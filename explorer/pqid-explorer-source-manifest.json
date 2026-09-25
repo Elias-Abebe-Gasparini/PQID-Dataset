@@ -1,0 +1,178 @@
+{
+  "version": "PQID_EXPLORER_21_NAVIGATION_20260925",
+  "d3Version": "7.9.0",
+  "sources": [
+    {
+      "path": "../../outreach_uk_20260916/RECORDS.json",
+      "sha256": "85a5b8395d1b343bfe2085a93e1b24588449b1317bc01c16caa6660a03469382"
+    },
+    {
+      "path": "../../outreach_uk_20260916/GEOGRAPHY.json",
+      "sha256": "022e1f9a6764f8fb5a3b2afc132eaa527a19e26960629f866813cae51895d897"
+    },
+    {
+      "path": "../../outreach_uk_20260916/INVENTORY_STATS.json",
+      "sha256": "f1bf9e97e5d6dd28b948ae1fcf3063c704803d3678863e9933719b745aff4dfc"
+    }
+  ],
+  "scope": "Aggregate discovery inventory, not confirmed outreach, respondents or workforce estimates. Architecture and lineage are teaching schematics. Measured views use original manuscript plotting inputs; schema counts refer to the documented core and exclude the conditional repair extension.",
+  "exportFields": {
+    "country": [
+      "id",
+      "mapId",
+      "name",
+      "region",
+      "status",
+      "count"
+    ],
+    "city": [
+      "id",
+      "country",
+      "city",
+      "count",
+      "point"
+    ]
+  },
+  "implementation": "Original implementation using D3 7.9.0 and TopoJSON client. Referenced GPL examples are design references; their application code is not copied.",
+  "data_sha256": "15efade4ed82cdfe8bd156143b48db291c443dd5fb66f7cc62079a8d11a23da9",
+  "html_sha256": "ab5ab0456e4bc09d90f5ccdece229631c6f3dfcac3e1cdc7b6e4020c08aad83e",
+  "wording_change": "Generic computational-provider roles in narration and diagrams. Schema explanation follows storage paths through an icicle layout.",
+  "research_sources": [
+    {
+      "path": "data/processed/pqid_2026_master_corpus.jsonl",
+      "bytes": 76129318,
+      "sha256": "c7abec73fcc0641a6b8e81838a72a766c0d8085fd3697fe6025fc1fcfffea512"
+    },
+    {
+      "path": "data/processed/pqid_2026_raw_github_circuits.jsonl",
+      "bytes": 355221784,
+      "sha256": "d9f29520b04a4b2f7b07d76a7910d4afb97223eed7aa547c5a30cd8040867490"
+    },
+    {
+      "path": "data/processed/train_clean.jsonl",
+      "bytes": 2817629711,
+      "sha256": "5048c396de467c30503f1563e5945d7b113e2b68d97ebf958a2464283f7e7adf"
+    },
+    {
+      "path": "data/processed/validation_clean.jsonl",
+      "bytes": 351492811,
+      "sha256": "57a22feee301fc0257f582a89ef4a82ae6d6299111e9681ae859aa8ed60b4b13"
+    },
+    {
+      "path": "data/processed/test_clean.jsonl",
+      "bytes": 348866612,
+      "sha256": "b3977f6cdb576cce26efea973bab06293ad7233ede87e674b6a4197a57e56cb5"
+    },
+    {
+      "path": "submissions/scientific_data/LICENSE_BEHAVIOR_DISTRIBUTION.csv",
+      "bytes": 337,
+      "sha256": "7327d76518463e421cfd83e6ef2fac3cfdfd204f70fa6f2e51a4b91fd2a28342"
+    },
+    {
+      "path": "submissions/scientific_data/LICENSE_BEHAVIOR_RELEASE_VIEW_DISTRIBUTION.csv",
+      "bytes": 898,
+      "sha256": "056ade7c6960c9389651e3fc718feb405e5ce14a86f7d31fd8037851b26a7983"
+    },
+    {
+      "path": "submissions/scientific_data/revision_work/b_licensing/publication_schema_20260915/PUBLICATION_SCHEMA.md",
+      "bytes": 23947,
+      "sha256": "e865b2cd2b17610ef4c7f61981ff0d6ec8719ddee91c1b6cd7f09641da04dec6"
+    },
+    {
+      "path": "submissions/scientific_data/plot_quantitative_figures.ipynb",
+      "bytes": 28643,
+      "sha256": "a3d81b24055f8e415f4b90876915f9f7b86e2a16e2b7a36ad79d0212ac757873"
+    },
+    {
+      "path": "submissions/scientific_data/plot_license_behavior_panel.py",
+      "bytes": 15347,
+      "sha256": "cc2765d4016c01c2ee6ecebaf01f3e5a55e14c9d55926356fb9284c7d6a8a60b"
+    }
+  ],
+  "research_method": "Original notebook cell 3 readiness, cell 5 semantic selection / numpy bins and 1.5-IQR boxes, cell 9 acquisition aggregation. Supplement licence CSVs copied without recategorisation. Schema core dictionary parsed, fixed containers not double-counted.",
+  "research_data_sha256": "0ed855624f6adfa14055818b53c4dd1d7d74d4c445b1e43b57f303a79be5717e",
+  "research_layout_sha256": "08f53a648b9c695bea6eea8245e079bc6ad74ca8bbfd2ef4aa0f5a16b8e2aeec",
+  "presentation_chapters": 21,
+  "presentation_layout_sha256": "2fa6361e9c750c494176b331caa774d1132371d81512e0fbe832cdfc787977b5",
+  "presentation_data_sha256": "eeea0bf3b9732b9bde439abf2bc2a432c08a0e8937bf629470ee2675030107b2",
+  "pareto": {
+    "repositories_in_detail": 24,
+    "full_curve_repositories": 4550,
+    "denominator_rows": 91719,
+    "source": "Existing verified acquisition aggregation; no reclassification"
+  },
+  "reference_deck": {
+    "path": "presentation/PQID_Research_Overview_2026-09-23_v8.pptx",
+    "sha256": "c6ad2c69878d7ca94e923562a501047e0b5aa8df35180fdd8b192254f7f31cf0",
+    "use": "Read-only ideas: target origins, scoped evidence and versioned release accounting"
+  },
+  "visual_methods": [
+    "D3 hierarchy and cluster",
+    "D3 circle packing",
+    "D3 weighted Sankey",
+    "D3 chord relationship map",
+    "D3 scales and Pareto paths",
+    "D3 arc research cycle",
+    "D3 partition/icicle",
+    "D3 interpolated evidence-pack zoom",
+    "Content-aware zoom retained for evidence packing and actual-path icicle; other diagrams retain full framing",
+    "Explicit Chapter 01 / 21 counter aligned to narration chapters",
+    "D3 acquisition routes with staged discovery, extraction and identity",
+    "Continuous flow through directed shared trunks and branch arms",
+    "Readable licensing labels; underlying schema keys unchanged",
+    "Unweighted selection checks above unchanged, measured release ribbons",
+    "Circuit q0 falls into Quantum / Instruction; gates form the centered original logo"
+  ],
+  "guided_motion_layout_sha256": "ecc7932abf77613c27de34e1f164beaff19a17901ee69c84e84ee58ef8003e20",
+  "schema_icicle": {
+    "named_attributes": 217,
+    "functional_families": 17,
+    "hierarchy": "Actual metadata paths",
+    "quantity": "One unit per named attribute; containers contain the sum of their leaves",
+    "focus_counts": [
+      217,
+      46,
+      6,
+      217
+    ],
+    "reference": "https://observablehq.com/@d3/zoomable-icicle"
+  },
+  "presentation_version": "PQID_TUTORIALS_19_EDITORIAL_20260925",
+  "chapter_refinement_layout_sha256": "f99bdd9046b9f0a83827e18f9c48347dab57654f297379affa0939ecffa04f21",
+  "navigation": {
+    "shared_component": "ui/Experience.html: PqidNavigation",
+    "layout": "Dropdown and grouped destination map; existing D3 treemap and icicle retained",
+    "portal_links": "Local preview links return to the assessment workspace. Hosted standalone media exposes its available research figures.",
+    "sources": [
+      {
+        "path": "ui/Experience.html",
+        "sha256": "96dcbfbb18df07ae5daa40df02039055baa1c734103d9571c7d2bd48900a4733"
+      },
+      {
+        "path": "ui/Style.html",
+        "sha256": "2e7aae4c102199cd554f44b5d29015012e216e7c5bd73d014113398b0ffba227"
+      },
+      {
+        "path": "tutorials/explorer/navigation_v21.js",
+        "sha256": "dfdf2e337a9ecaf5972b10990a77d07fdd9ca083cfefd90ea9106f926928b521"
+      },
+      {
+        "path": "tutorials/explorer/app.js",
+        "sha256": "4ef23527ddc5ea063a24504ed543110d46985b7440c7cab804dcbc50b11a016c"
+      },
+      {
+        "path": "tutorials/explorer/nesting_v16.js",
+        "sha256": "302f430fe4ec75e18fcad036dc650c1b94974fdea40f17a34a3ca7e3dceaa0fa"
+      },
+      {
+        "path": "tutorials/explorer/template.html",
+        "sha256": "73c76107aa2f12a42f015ebd698cc98586951e7e95c21124afa625d1d4ff053b"
+      },
+      {
+        "path": "tutorials/build_explorer_page.py",
+        "sha256": "08f4b003caa7a49ea993d3e987666d322509a6d4e2314ae8abdb55b40ee19c3e"
+      }
+    ]
+  },
+  "metadata_label_policy": "Display labels replace underscores with spaces and show path segments with chevrons. Exact JSON keys, data values and selector values remain unchanged; technical field paths remain available in a collapsed panel."
+}

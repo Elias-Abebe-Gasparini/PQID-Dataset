@@ -1,0 +1,81 @@
+{
+  "version": "PQID_PUBLIC_SITE_20260925",
+  "scope": "Public research explorer, reusable synthetic audit toolkit and certificate verifier. No participant or private assessment records.",
+  "files": [
+    {
+      "path": ".nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "downloads/PQID_Audit_Checklist.md",
+      "bytes": 1891,
+      "sha256": "4d2d8d343950e69978c3f7074d038d66aca57b413fdeef7b6d68942e42add439"
+    },
+    {
+      "path": "downloads/PQID_Audit_Toolkit.ipynb",
+      "bytes": 6292,
+      "sha256": "5c29b637f74b4c2353652462259055525c51c518fc23ca6d520a8342d4f579d3"
+    },
+    {
+      "path": "downloads/PQID_Public_Audit_Toolkit.zip",
+      "bytes": 3112,
+      "sha256": "a224e9f8787536e8f0bde823bb8a33f580f4016cfe586a39fdbfbb4e712b300c"
+    },
+    {
+      "path": "explorer/index.html",
+      "bytes": 1681895,
+      "sha256": "ab5ab0456e4bc09d90f5ccdece229631c6f3dfcac3e1cdc7b6e4020c08aad83e"
+    },
+    {
+      "path": "explorer/pqid-explorer-source-manifest.json",
+      "bytes": 7983,
+      "sha256": "d17715e690b921ee7cfee7b1b870fa0919d4acf26e57e59256f7580663d7979b"
+    },
+    {
+      "path": "index.html",
+      "bytes": 3259,
+      "sha256": "e6c89f0236185e296b536a2c63a4bc8bf49f369ab136e6561ce4341d59bb38d8"
+    },
+    {
+      "path": "site.css",
+      "bytes": 2393,
+      "sha256": "069b1c727b222d4396c550903f98d2296106f9fe5b20a1eb7922081cfa733824"
+    },
+    {
+      "path": "verify/app.js",
+      "bytes": 6954,
+      "sha256": "b189f1299a9c40eef81e45655536d4f3b3e7b555aaad772575626a09efbe8e60"
+    },
+    {
+      "path": "verify/index.html",
+      "bytes": 3158,
+      "sha256": "81f1bbf1ac0dd1f76b2353fd2e2fa5c2e4f6944bbf64ac837bd87554d443bc1f"
+    },
+    {
+      "path": "verify/manifest.json",
+      "bytes": 1008,
+      "sha256": "5ba2ce08775f7ea981dc383343d7426a38db39b8c911612037e7b78c30467395"
+    },
+    {
+      "path": "verify/portable.js",
+      "bytes": 6007,
+      "sha256": "eeec2c49693b28f9920c57755e82a31c3b9c8f6c008ad3b57e0030319ab19252"
+    },
+    {
+      "path": "verify/style.css",
+      "bytes": 3603,
+      "sha256": "0e8b31bcd474898f098407d9052479abc508c17d2f40e4c1fe23d94889abbcc5"
+    },
+    {
+      "path": "verify/sw.js",
+      "bytes": 1078,
+      "sha256": "535780c1eb53bee3894788344310f9a37121bc8603502df7a30fa564c0d745cf"
+    },
+    {
+      "path": "verify/trust.json",
+      "bytes": 969,
+      "sha256": "9861198453eb9200edd480344c7fbab7ade343902489c4939ef643d213764e38"
+    }
+  ]
+}

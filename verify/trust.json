@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "issuerId": "pqid-hair",
+  "issuer": {
+    "name": "PQID / HAIR Laboratory, Yonsei University",
+    "coordinator": "Elias Abebe Gasparini",
+    "role": "Project representative and coordinator",
+    "projectUrl": "https://github.com/Elias-Abebe-Gasparini/PQID-Dataset"
+  },
+  "publicKeys": {
+    "pqid-2026-09-25-0c56e7040c00": {
+      "kty": "RSA",
+      "n": "zQ8OZVlxyMTZfi-RNQuDfXwlF28X6hqoznWzv-jfblzP4iXjQb71mAjyLBkQS_OFGEzLLN-D4JRZ-B0gNtidWFCOGztYkoOR8_hxo1rCTvbAA5PiG84Q16_Rbg8RngpPFM3TkeHVO7CQ0SeEvw42vuCOaDLLtrfUJEYGIuCFV9Rjki8_Q5vrGK2UC9hlqYjva746Vv1Vvl10GynRXKGF5m8R_V3DkbbvQDEzFRq2tfQP-FrKODhW8P6F-u5Mj1Sk0xe4p_743F28N42t_2SDIIGykIs5we4nYNDHo6GGLefQgB0y2k-ungbITT8ZGoV99nSV9DB0E1-ZX74S19PFKAqO7qrg50lRsDmwikVyaHCi7BdR7pPkaiRjnlgPmCiIlmH_HYoTK8-vFn-nxipUzV0Z2QDY4t-nq8MV5OGy2rV1-896gClMASL6Z6sLrY7AkW5kw-HwMTOJ3D9LvNOjyoG6zsp1jnavHOZrGN5ZRi3UXbrK0eAFddKcMqzm2hOD",
+      "e": "AQAB"
+    }
+  },
+  "allowPreview": false
+}
