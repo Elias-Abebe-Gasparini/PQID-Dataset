@@ -1,5 +1,5 @@
 /* Cache the application and trusted keys only. Never store certificate input or status responses. */
-const CACHE='pqid-verifier-2d5f5a7026616c660298',FILES=['./','index.html','style.css','app.js','portable.js','trust.json'];
+const CACHE='pqid-verifier-497e58994554ac975dd1',FILES=['./','index.html','style.css','app.js','portable.js','trust.json'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('pqid-verifier-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',event=>{if(event.request.method!=='GET')return;const u=new URL(event.request.url),base=new URL(self.registration.scope);if(u.origin!==base.origin||!u.pathname.startsWith(base.pathname))return;const relative=u.pathname.slice(base.pathname.length);if(u.search||!['','index.html','style.css','app.js','portable.js','trust.json'].includes(relative))return;event.respondWith(fetch(event.request).catch(()=>caches.open(CACHE).then(cache=>cache.match(event.request))));});

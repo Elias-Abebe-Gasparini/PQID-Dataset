@@ -1,5 +1,5 @@
 {
-  "version": "2d5f5a7026616c660298",
+  "version": "497e58994554ac975dd1",
   "status": "BUILT_NOT_DEPLOYED",
   "preview": false,
   "files": [
@@ -15,13 +15,13 @@
     },
     {
       "path": "app.js",
-      "bytes": 6954,
-      "sha256": "b189f1299a9c40eef81e45655536d4f3b3e7b555aaad772575626a09efbe8e60"
+      "bytes": 6985,
+      "sha256": "497e58994554ac975dd179ce3f62dec84ce2566b1cd19772ed8481750ae4159c"
     },
     {
       "path": "sw.js",
       "bytes": 1078,
-      "sha256": "535780c1eb53bee3894788344310f9a37121bc8603502df7a30fa564c0d745cf"
+      "sha256": "ed1aa0f6a9b3fc396a2b4145a69fa315bf8ab621bf59933763e3d58fc236ab15"
     },
     {
       "path": "portable.js",
