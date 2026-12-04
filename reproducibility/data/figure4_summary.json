@@ -1,0 +1,5466 @@
+{
+ "curves": {
+  "Linear SVM / text": [
+   {
+    "nominal_budget": 0.01,
+    "reviewed": 15,
+    "expected_found": 2.0,
+    "actual_budget": 0.010344827586206896,
+    "capture": 0.0392156862745098,
+    "precision": 0.13333333333333333,
+    "random_capture": 0.010344827586206895
+   },
+   {
+    "nominal_budget": 0.02,
+    "reviewed": 30,
+    "expected_found": 3.0,
+    "actual_budget": 0.020689655172413793,
+    "capture": 0.058823529411764705,
+    "precision": 0.1,
+    "random_capture": 0.02068965517241379
+   },
+   {
+    "nominal_budget": 0.03,
+    "reviewed": 45,
+    "expected_found": 4.0,
+    "actual_budget": 0.03103448275862069,
+    "capture": 0.0784313725490196,
+    "precision": 0.08888888888888889,
+    "random_capture": 0.03103448275862069
+   },
+   {
+    "nominal_budget": 0.04,
+    "reviewed": 60,
+    "expected_found": 4.0,
+    "actual_budget": 0.041379310344827586,
+    "capture": 0.0784313725490196,
+    "precision": 0.06666666666666667,
+    "random_capture": 0.04137931034482758
+   },
+   {
+    "nominal_budget": 0.05,
+    "reviewed": 75,
+    "expected_found": 5.0,
+    "actual_budget": 0.05172413793103448,
+    "capture": 0.09803921568627451,
+    "precision": 0.06666666666666667,
+    "random_capture": 0.051724137931034496
+   },
+   {
+    "nominal_budget": 0.06,
+    "reviewed": 90,
+    "expected_found": 5.0,
+    "actual_budget": 0.06206896551724138,
+    "capture": 0.09803921568627451,
+    "precision": 0.05555555555555555,
+    "random_capture": 0.06206896551724138
+   },
+   {
+    "nominal_budget": 0.07,
+    "reviewed": 105,
+    "expected_found": 6.0,
+    "actual_budget": 0.07241379310344828,
+    "capture": 0.11764705882352941,
+    "precision": 0.05714285714285714,
+    "random_capture": 0.07241379310344828
+   },
+   {
+    "nominal_budget": 0.08,
+    "reviewed": 120,
+    "expected_found": 6.0,
+    "actual_budget": 0.08275862068965517,
+    "capture": 0.11764705882352941,
+    "precision": 0.05,
+    "random_capture": 0.08275862068965516
+   },
+   {
+    "nominal_budget": 0.09,
+    "reviewed": 135,
+    "expected_found": 7.0,
+    "actual_budget": 0.09310344827586207,
+    "capture": 0.13725490196078433,
+    "precision": 0.05185185185185185,
+    "random_capture": 0.09310344827586206
+   },
+   {
+    "nominal_budget": 0.1,
+    "reviewed": 145,
+    "expected_found": 7.0,
+    "actual_budget": 0.1,
+    "capture": 0.13725490196078433,
+    "precision": 0.04827586206896552,
+    "random_capture": 0.09999999999999999
+   },
+   {
+    "nominal_budget": 0.11,
+    "reviewed": 160,
+    "expected_found": 8.0,
+    "actual_budget": 0.1103448275862069,
+    "capture": 0.1568627450980392,
+    "precision": 0.05,
+    "random_capture": 0.1103448275862069
+   },
+   {
+    "nominal_budget": 0.12,
+    "reviewed": 175,
+    "expected_found": 10.0,
+    "actual_budget": 0.1206896551724138,
+    "capture": 0.19607843137254902,
+    "precision": 0.05714285714285714,
+    "random_capture": 0.12068965517241378
+   },
+   {
+    "nominal_budget": 0.13,
+    "reviewed": 190,
+    "expected_found": 10.0,
+    "actual_budget": 0.1310344827586207,
+    "capture": 0.19607843137254902,
+    "precision": 0.05263157894736842,
+    "random_capture": 0.13103448275862067
+   },
+   {
+    "nominal_budget": 0.14,
+    "reviewed": 205,
+    "expected_found": 11.0,
+    "actual_budget": 0.1413793103448276,
+    "capture": 0.21568627450980393,
+    "precision": 0.05365853658536585,
+    "random_capture": 0.1413793103448276
+   },
+   {
+    "nominal_budget": 0.15,
+    "reviewed": 220,
+    "expected_found": 13.0,
+    "actual_budget": 0.15172413793103448,
+    "capture": 0.2549019607843137,
+    "precision": 0.05909090909090909,
+    "random_capture": 0.15172413793103445
+   },
+   {
+    "nominal_budget": 0.16,
+    "reviewed": 235,
+    "expected_found": 14.0,
+    "actual_budget": 0.16206896551724137,
+    "capture": 0.27450980392156865,
+    "precision": 0.059574468085106386,
+    "random_capture": 0.16206896551724137
+   },
+   {
+    "nominal_budget": 0.17,
+    "reviewed": 250,
+    "expected_found": 14.0,
+    "actual_budget": 0.1724137931034483,
+    "capture": 0.27450980392156865,
+    "precision": 0.056,
+    "random_capture": 0.1724137931034483
+   },
+   {
+    "nominal_budget": 0.18,
+    "reviewed": 265,
+    "expected_found": 15.0,
+    "actual_budget": 0.18275862068965518,
+    "capture": 0.29411764705882354,
+    "precision": 0.05660377358490566,
+    "random_capture": 0.1827586206896552
+   },
+   {
+    "nominal_budget": 0.19,
+    "reviewed": 280,
+    "expected_found": 15.0,
+    "actual_budget": 0.19310344827586207,
+    "capture": 0.29411764705882354,
+    "precision": 0.05357142857142857,
+    "random_capture": 0.19310344827586207
+   },
+   {
+    "nominal_budget": 0.2,
+    "reviewed": 290,
+    "expected_found": 15.0,
+    "actual_budget": 0.2,
+    "capture": 0.29411764705882354,
+    "precision": 0.05172413793103448,
+    "random_capture": 0.19999999999999998
+   },
+   {
+    "nominal_budget": 0.21,
+    "reviewed": 305,
+    "expected_found": 15.0,
+    "actual_budget": 0.2103448275862069,
+    "capture": 0.29411764705882354,
+    "precision": 0.04918032786885246,
+    "random_capture": 0.21034482758620687
+   },
+   {
+    "nominal_budget": 0.22,
+    "reviewed": 320,
+    "expected_found": 16.0,
+    "actual_budget": 0.2206896551724138,
+    "capture": 0.3137254901960784,
+    "precision": 0.05,
+    "random_capture": 0.2206896551724138
+   },
+   {
+    "nominal_budget": 0.23,
+    "reviewed": 335,
+    "expected_found": 16.0,
+    "actual_budget": 0.23103448275862068,
+    "capture": 0.3137254901960784,
+    "precision": 0.04776119402985075,
+    "random_capture": 0.23103448275862065
+   },
+   {
+    "nominal_budget": 0.24,
+    "reviewed": 350,
+    "expected_found": 16.0,
+    "actual_budget": 0.2413793103448276,
+    "capture": 0.3137254901960784,
+    "precision": 0.045714285714285714,
+    "random_capture": 0.24137931034482757
+   },
+   {
+    "nominal_budget": 0.25,
+    "reviewed": 365,
+    "expected_found": 16.0,
+    "actual_budget": 0.2517241379310345,
+    "capture": 0.3137254901960784,
+    "precision": 0.043835616438356165,
+    "random_capture": 0.2517241379310345
+   },
+   {
+    "nominal_budget": 0.26,
+    "reviewed": 380,
+    "expected_found": 17.0,
+    "actual_budget": 0.2620689655172414,
+    "capture": 0.3333333333333333,
+    "precision": 0.04473684210526316,
+    "random_capture": 0.26206896551724135
+   },
+   {
+    "nominal_budget": 0.27,
+    "reviewed": 395,
+    "expected_found": 18.0,
+    "actual_budget": 0.27241379310344827,
+    "capture": 0.35294117647058826,
+    "precision": 0.04556962025316456,
+    "random_capture": 0.27241379310344827
+   },
+   {
+    "nominal_budget": 0.28,
+    "reviewed": 410,
+    "expected_found": 18.0,
+    "actual_budget": 0.2827586206896552,
+    "capture": 0.35294117647058826,
+    "precision": 0.04390243902439024,
+    "random_capture": 0.2827586206896552
+   },
+   {
+    "nominal_budget": 0.29,
+    "reviewed": 425,
+    "expected_found": 19.0,
+    "actual_budget": 0.29310344827586204,
+    "capture": 0.37254901960784315,
+    "precision": 0.04470588235294118,
+    "random_capture": 0.293103448275862
+   },
+   {
+    "nominal_budget": 0.3,
+    "reviewed": 435,
+    "expected_found": 20.0,
+    "actual_budget": 0.3,
+    "capture": 0.39215686274509803,
+    "precision": 0.04597701149425287,
+    "random_capture": 0.3
+   },
+   {
+    "nominal_budget": 0.31,
+    "reviewed": 450,
+    "expected_found": 22.0,
+    "actual_budget": 0.3103448275862069,
+    "capture": 0.43137254901960786,
+    "precision": 0.04888888888888889,
+    "random_capture": 0.3103448275862069
+   },
+   {
+    "nominal_budget": 0.32,
+    "reviewed": 465,
+    "expected_found": 22.0,
+    "actual_budget": 0.32068965517241377,
+    "capture": 0.43137254901960786,
+    "precision": 0.047311827956989246,
+    "random_capture": 0.32068965517241377
+   },
+   {
+    "nominal_budget": 0.33,
+    "reviewed": 480,
+    "expected_found": 22.0,
+    "actual_budget": 0.3310344827586207,
+    "capture": 0.43137254901960786,
+    "precision": 0.04583333333333333,
+    "random_capture": 0.33103448275862063
+   },
+   {
+    "nominal_budget": 0.34,
+    "reviewed": 495,
+    "expected_found": 22.0,
+    "actual_budget": 0.3413793103448276,
+    "capture": 0.43137254901960786,
+    "precision": 0.044444444444444446,
+    "random_capture": 0.3413793103448276
+   },
+   {
+    "nominal_budget": 0.35,
+    "reviewed": 510,
+    "expected_found": 24.0,
+    "actual_budget": 0.35172413793103446,
+    "capture": 0.47058823529411764,
+    "precision": 0.047058823529411764,
+    "random_capture": 0.3517241379310344
+   },
+   {
+    "nominal_budget": 0.36,
+    "reviewed": 525,
+    "expected_found": 24.0,
+    "actual_budget": 0.3620689655172414,
+    "capture": 0.47058823529411764,
+    "precision": 0.045714285714285714,
+    "random_capture": 0.3620689655172414
+   },
+   {
+    "nominal_budget": 0.37,
+    "reviewed": 540,
+    "expected_found": 24.0,
+    "actual_budget": 0.3724137931034483,
+    "capture": 0.47058823529411764,
+    "precision": 0.044444444444444446,
+    "random_capture": 0.37241379310344824
+   },
+   {
+    "nominal_budget": 0.38,
+    "reviewed": 555,
+    "expected_found": 25.0,
+    "actual_budget": 0.38275862068965516,
+    "capture": 0.49019607843137253,
+    "precision": 0.04504504504504504,
+    "random_capture": 0.3827586206896551
+   },
+   {
+    "nominal_budget": 0.39,
+    "reviewed": 570,
+    "expected_found": 25.0,
+    "actual_budget": 0.3931034482758621,
+    "capture": 0.49019607843137253,
+    "precision": 0.043859649122807015,
+    "random_capture": 0.39310344827586213
+   },
+   {
+    "nominal_budget": 0.4,
+    "reviewed": 580,
+    "expected_found": 25.0,
+    "actual_budget": 0.4,
+    "capture": 0.49019607843137253,
+    "precision": 0.04310344827586207,
+    "random_capture": 0.39999999999999997
+   },
+   {
+    "nominal_budget": 0.41,
+    "reviewed": 595,
+    "expected_found": 25.0,
+    "actual_budget": 0.4103448275862069,
+    "capture": 0.49019607843137253,
+    "precision": 0.04201680672268908,
+    "random_capture": 0.41034482758620683
+   },
+   {
+    "nominal_budget": 0.42,
+    "reviewed": 610,
+    "expected_found": 25.0,
+    "actual_budget": 0.4206896551724138,
+    "capture": 0.49019607843137253,
+    "precision": 0.040983606557377046,
+    "random_capture": 0.42068965517241375
+   },
+   {
+    "nominal_budget": 0.43,
+    "reviewed": 625,
+    "expected_found": 27.0,
+    "actual_budget": 0.43103448275862066,
+    "capture": 0.5294117647058824,
+    "precision": 0.0432,
+    "random_capture": 0.4310344827586206
+   },
+   {
+    "nominal_budget": 0.44,
+    "reviewed": 640,
+    "expected_found": 29.0,
+    "actual_budget": 0.4413793103448276,
+    "capture": 0.5686274509803921,
+    "precision": 0.0453125,
+    "random_capture": 0.4413793103448276
+   },
+   {
+    "nominal_budget": 0.45,
+    "reviewed": 655,
+    "expected_found": 29.0,
+    "actual_budget": 0.4517241379310345,
+    "capture": 0.5686274509803921,
+    "precision": 0.044274809160305344,
+    "random_capture": 0.4517241379310345
+   },
+   {
+    "nominal_budget": 0.46,
+    "reviewed": 670,
+    "expected_found": 29.0,
+    "actual_budget": 0.46206896551724136,
+    "capture": 0.5686274509803921,
+    "precision": 0.04328358208955224,
+    "random_capture": 0.4620689655172413
+   },
+   {
+    "nominal_budget": 0.47,
+    "reviewed": 685,
+    "expected_found": 29.0,
+    "actual_budget": 0.4724137931034483,
+    "capture": 0.5686274509803921,
+    "precision": 0.042335766423357665,
+    "random_capture": 0.4724137931034483
+   },
+   {
+    "nominal_budget": 0.48,
+    "reviewed": 700,
+    "expected_found": 32.0,
+    "actual_budget": 0.4827586206896552,
+    "capture": 0.6274509803921569,
+    "precision": 0.045714285714285714,
+    "random_capture": 0.48275862068965514
+   },
+   {
+    "nominal_budget": 0.49,
+    "reviewed": 715,
+    "expected_found": 32.0,
+    "actual_budget": 0.49310344827586206,
+    "capture": 0.6274509803921569,
+    "precision": 0.044755244755244755,
+    "random_capture": 0.49310344827586206
+   },
+   {
+    "nominal_budget": 0.5,
+    "reviewed": 725,
+    "expected_found": 32.0,
+    "actual_budget": 0.5,
+    "capture": 0.6274509803921569,
+    "precision": 0.044137931034482755,
+    "random_capture": 0.5
+   },
+   {
+    "nominal_budget": 0.51,
+    "reviewed": 740,
+    "expected_found": 32.0,
+    "actual_budget": 0.5103448275862069,
+    "capture": 0.6274509803921569,
+    "precision": 0.043243243243243246,
+    "random_capture": 0.5103448275862069
+   },
+   {
+    "nominal_budget": 0.52,
+    "reviewed": 755,
+    "expected_found": 32.0,
+    "actual_budget": 0.5206896551724138,
+    "capture": 0.6274509803921569,
+    "precision": 0.0423841059602649,
+    "random_capture": 0.520689655172414
+   },
+   {
+    "nominal_budget": 0.53,
+    "reviewed": 770,
+    "expected_found": 32.0,
+    "actual_budget": 0.5310344827586206,
+    "capture": 0.6274509803921569,
+    "precision": 0.04155844155844156,
+    "random_capture": 0.5310344827586206
+   },
+   {
+    "nominal_budget": 0.54,
+    "reviewed": 785,
+    "expected_found": 33.0,
+    "actual_budget": 0.5413793103448276,
+    "capture": 0.6470588235294118,
+    "precision": 0.04203821656050955,
+    "random_capture": 0.5413793103448276
+   },
+   {
+    "nominal_budget": 0.55,
+    "reviewed": 800,
+    "expected_found": 34.0,
+    "actual_budget": 0.5517241379310345,
+    "capture": 0.6666666666666666,
+    "precision": 0.0425,
+    "random_capture": 0.5517241379310346
+   },
+   {
+    "nominal_budget": 0.56,
+    "reviewed": 815,
+    "expected_found": 34.0,
+    "actual_budget": 0.5620689655172414,
+    "capture": 0.6666666666666666,
+    "precision": 0.04171779141104295,
+    "random_capture": 0.5620689655172414
+   },
+   {
+    "nominal_budget": 0.57,
+    "reviewed": 830,
+    "expected_found": 35.0,
+    "actual_budget": 0.5724137931034483,
+    "capture": 0.6862745098039216,
+    "precision": 0.04216867469879518,
+    "random_capture": 0.5724137931034482
+   },
+   {
+    "nominal_budget": 0.58,
+    "reviewed": 845,
+    "expected_found": 35.0,
+    "actual_budget": 0.5827586206896552,
+    "capture": 0.6862745098039216,
+    "precision": 0.04142011834319527,
+    "random_capture": 0.5827586206896552
+   },
+   {
+    "nominal_budget": 0.59,
+    "reviewed": 860,
+    "expected_found": 36.0,
+    "actual_budget": 0.593103448275862,
+    "capture": 0.7058823529411765,
+    "precision": 0.04186046511627907,
+    "random_capture": 0.593103448275862
+   },
+   {
+    "nominal_budget": 0.6,
+    "reviewed": 870,
+    "expected_found": 36.0,
+    "actual_budget": 0.6,
+    "capture": 0.7058823529411765,
+    "precision": 0.041379310344827586,
+    "random_capture": 0.6
+   },
+   {
+    "nominal_budget": 0.61,
+    "reviewed": 885,
+    "expected_found": 37.0,
+    "actual_budget": 0.6103448275862069,
+    "capture": 0.7254901960784313,
+    "precision": 0.04180790960451977,
+    "random_capture": 0.6103448275862069
+   },
+   {
+    "nominal_budget": 0.62,
+    "reviewed": 900,
+    "expected_found": 38.0,
+    "actual_budget": 0.6206896551724138,
+    "capture": 0.7450980392156863,
+    "precision": 0.042222222222222223,
+    "random_capture": 0.6206896551724138
+   },
+   {
+    "nominal_budget": 0.63,
+    "reviewed": 915,
+    "expected_found": 39.0,
+    "actual_budget": 0.6310344827586207,
+    "capture": 0.7647058823529411,
+    "precision": 0.04262295081967213,
+    "random_capture": 0.6310344827586206
+   },
+   {
+    "nominal_budget": 0.64,
+    "reviewed": 930,
+    "expected_found": 40.0,
+    "actual_budget": 0.6413793103448275,
+    "capture": 0.7843137254901961,
+    "precision": 0.043010752688172046,
+    "random_capture": 0.6413793103448275
+   },
+   {
+    "nominal_budget": 0.65,
+    "reviewed": 945,
+    "expected_found": 41.0,
+    "actual_budget": 0.6517241379310345,
+    "capture": 0.803921568627451,
+    "precision": 0.04338624338624339,
+    "random_capture": 0.6517241379310345
+   },
+   {
+    "nominal_budget": 0.66,
+    "reviewed": 960,
+    "expected_found": 42.0,
+    "actual_budget": 0.6620689655172414,
+    "capture": 0.8235294117647058,
+    "precision": 0.04375,
+    "random_capture": 0.6620689655172413
+   },
+   {
+    "nominal_budget": 0.67,
+    "reviewed": 975,
+    "expected_found": 42.0,
+    "actual_budget": 0.6724137931034483,
+    "capture": 0.8235294117647058,
+    "precision": 0.043076923076923075,
+    "random_capture": 0.6724137931034482
+   },
+   {
+    "nominal_budget": 0.68,
+    "reviewed": 990,
+    "expected_found": 42.0,
+    "actual_budget": 0.6827586206896552,
+    "capture": 0.8235294117647058,
+    "precision": 0.04242424242424243,
+    "random_capture": 0.6827586206896552
+   },
+   {
+    "nominal_budget": 0.69,
+    "reviewed": 1005,
+    "expected_found": 42.0,
+    "actual_budget": 0.6931034482758621,
+    "capture": 0.8235294117647058,
+    "precision": 0.041791044776119404,
+    "random_capture": 0.6931034482758622
+   },
+   {
+    "nominal_budget": 0.7,
+    "reviewed": 1015,
+    "expected_found": 43.0,
+    "actual_budget": 0.7,
+    "capture": 0.8431372549019608,
+    "precision": 0.042364532019704436,
+    "random_capture": 0.7000000000000001
+   },
+   {
+    "nominal_budget": 0.71,
+    "reviewed": 1030,
+    "expected_found": 43.0,
+    "actual_budget": 0.7103448275862069,
+    "capture": 0.8431372549019608,
+    "precision": 0.04174757281553398,
+    "random_capture": 0.7103448275862068
+   },
+   {
+    "nominal_budget": 0.72,
+    "reviewed": 1045,
+    "expected_found": 44.0,
+    "actual_budget": 0.7206896551724138,
+    "capture": 0.8627450980392157,
+    "precision": 0.042105263157894736,
+    "random_capture": 0.7206896551724138
+   },
+   {
+    "nominal_budget": 0.73,
+    "reviewed": 1060,
+    "expected_found": 45.0,
+    "actual_budget": 0.7310344827586207,
+    "capture": 0.8823529411764706,
+    "precision": 0.04245283018867924,
+    "random_capture": 0.7310344827586208
+   },
+   {
+    "nominal_budget": 0.74,
+    "reviewed": 1075,
+    "expected_found": 45.0,
+    "actual_budget": 0.7413793103448276,
+    "capture": 0.8823529411764706,
+    "precision": 0.04186046511627907,
+    "random_capture": 0.7413793103448276
+   },
+   {
+    "nominal_budget": 0.75,
+    "reviewed": 1090,
+    "expected_found": 45.0,
+    "actual_budget": 0.7517241379310344,
+    "capture": 0.8823529411764706,
+    "precision": 0.04128440366972477,
+    "random_capture": 0.7517241379310344
+   },
+   {
+    "nominal_budget": 0.76,
+    "reviewed": 1105,
+    "expected_found": 45.0,
+    "actual_budget": 0.7620689655172413,
+    "capture": 0.8823529411764706,
+    "precision": 0.04072398190045249,
+    "random_capture": 0.7620689655172415
+   },
+   {
+    "nominal_budget": 0.77,
+    "reviewed": 1120,
+    "expected_found": 45.0,
+    "actual_budget": 0.7724137931034483,
+    "capture": 0.8823529411764706,
+    "precision": 0.04017857142857143,
+    "random_capture": 0.7724137931034483
+   },
+   {
+    "nominal_budget": 0.78,
+    "reviewed": 1135,
+    "expected_found": 46.0,
+    "actual_budget": 0.7827586206896552,
+    "capture": 0.9019607843137255,
+    "precision": 0.04052863436123348,
+    "random_capture": 0.7827586206896552
+   },
+   {
+    "nominal_budget": 0.79,
+    "reviewed": 1150,
+    "expected_found": 46.0,
+    "actual_budget": 0.7931034482758621,
+    "capture": 0.9019607843137255,
+    "precision": 0.04,
+    "random_capture": 0.7931034482758621
+   },
+   {
+    "nominal_budget": 0.8,
+    "reviewed": 1160,
+    "expected_found": 47.0,
+    "actual_budget": 0.8,
+    "capture": 0.9215686274509803,
+    "precision": 0.04051724137931034,
+    "random_capture": 0.7999999999999999
+   },
+   {
+    "nominal_budget": 0.81,
+    "reviewed": 1175,
+    "expected_found": 47.0,
+    "actual_budget": 0.8103448275862069,
+    "capture": 0.9215686274509803,
+    "precision": 0.04,
+    "random_capture": 0.8103448275862067
+   },
+   {
+    "nominal_budget": 0.82,
+    "reviewed": 1190,
+    "expected_found": 47.0,
+    "actual_budget": 0.8206896551724138,
+    "capture": 0.9215686274509803,
+    "precision": 0.03949579831932773,
+    "random_capture": 0.8206896551724137
+   },
+   {
+    "nominal_budget": 0.83,
+    "reviewed": 1205,
+    "expected_found": 47.0,
+    "actual_budget": 0.8310344827586207,
+    "capture": 0.9215686274509803,
+    "precision": 0.03900414937759336,
+    "random_capture": 0.8310344827586206
+   },
+   {
+    "nominal_budget": 0.84,
+    "reviewed": 1220,
+    "expected_found": 47.0,
+    "actual_budget": 0.8413793103448276,
+    "capture": 0.9215686274509803,
+    "precision": 0.038524590163934426,
+    "random_capture": 0.8413793103448275
+   },
+   {
+    "nominal_budget": 0.85,
+    "reviewed": 1235,
+    "expected_found": 48.0,
+    "actual_budget": 0.8517241379310345,
+    "capture": 0.9411764705882353,
+    "precision": 0.038866396761133605,
+    "random_capture": 0.8517241379310345
+   },
+   {
+    "nominal_budget": 0.86,
+    "reviewed": 1250,
+    "expected_found": 49.0,
+    "actual_budget": 0.8620689655172413,
+    "capture": 0.9607843137254902,
+    "precision": 0.0392,
+    "random_capture": 0.8620689655172412
+   },
+   {
+    "nominal_budget": 0.87,
+    "reviewed": 1265,
+    "expected_found": 50.0,
+    "actual_budget": 0.8724137931034482,
+    "capture": 0.9803921568627451,
+    "precision": 0.039525691699604744,
+    "random_capture": 0.8724137931034482
+   },
+   {
+    "nominal_budget": 0.88,
+    "reviewed": 1280,
+    "expected_found": 50.0,
+    "actual_budget": 0.8827586206896552,
+    "capture": 0.9803921568627451,
+    "precision": 0.0390625,
+    "random_capture": 0.8827586206896552
+   },
+   {
+    "nominal_budget": 0.89,
+    "reviewed": 1295,
+    "expected_found": 50.0,
+    "actual_budget": 0.8931034482758621,
+    "capture": 0.9803921568627451,
+    "precision": 0.03861003861003861,
+    "random_capture": 0.893103448275862
+   },
+   {
+    "nominal_budget": 0.9,
+    "reviewed": 1305,
+    "expected_found": 50.0,
+    "actual_budget": 0.9,
+    "capture": 0.9803921568627451,
+    "precision": 0.038314176245210725,
+    "random_capture": 0.9
+   },
+   {
+    "nominal_budget": 0.91,
+    "reviewed": 1320,
+    "expected_found": 50.0,
+    "actual_budget": 0.9103448275862069,
+    "capture": 0.9803921568627451,
+    "precision": 0.03787878787878788,
+    "random_capture": 0.9103448275862069
+   },
+   {
+    "nominal_budget": 0.92,
+    "reviewed": 1335,
+    "expected_found": 50.0,
+    "actual_budget": 0.9206896551724137,
+    "capture": 0.9803921568627451,
+    "precision": 0.03745318352059925,
+    "random_capture": 0.9206896551724139
+   },
+   {
+    "nominal_budget": 0.93,
+    "reviewed": 1350,
+    "expected_found": 50.0,
+    "actual_budget": 0.9310344827586207,
+    "capture": 0.9803921568627451,
+    "precision": 0.037037037037037035,
+    "random_capture": 0.9310344827586207
+   },
+   {
+    "nominal_budget": 0.94,
+    "reviewed": 1365,
+    "expected_found": 50.0,
+    "actual_budget": 0.9413793103448276,
+    "capture": 0.9803921568627451,
+    "precision": 0.03663003663003663,
+    "random_capture": 0.9413793103448276
+   },
+   {
+    "nominal_budget": 0.95,
+    "reviewed": 1380,
+    "expected_found": 50.0,
+    "actual_budget": 0.9517241379310345,
+    "capture": 0.9803921568627451,
+    "precision": 0.036231884057971016,
+    "random_capture": 0.9517241379310346
+   },
+   {
+    "nominal_budget": 0.96,
+    "reviewed": 1395,
+    "expected_found": 50.0,
+    "actual_budget": 0.9620689655172414,
+    "capture": 0.9803921568627451,
+    "precision": 0.035842293906810034,
+    "random_capture": 0.9620689655172415
+   },
+   {
+    "nominal_budget": 0.97,
+    "reviewed": 1410,
+    "expected_found": 50.0,
+    "actual_budget": 0.9724137931034482,
+    "capture": 0.9803921568627451,
+    "precision": 0.03546099290780142,
+    "random_capture": 0.9724137931034482
+   },
+   {
+    "nominal_budget": 0.98,
+    "reviewed": 1425,
+    "expected_found": 51.0,
+    "actual_budget": 0.9827586206896551,
+    "capture": 1.0,
+    "precision": 0.035789473684210524,
+    "random_capture": 0.9827586206896552
+   },
+   {
+    "nominal_budget": 0.99,
+    "reviewed": 1440,
+    "expected_found": 51.0,
+    "actual_budget": 0.993103448275862,
+    "capture": 1.0,
+    "precision": 0.035416666666666666,
+    "random_capture": 0.993103448275862
+   },
+   {
+    "nominal_budget": 1.0,
+    "reviewed": 1450,
+    "expected_found": 51.0,
+    "actual_budget": 1.0,
+    "capture": 1.0,
+    "precision": 0.03517241379310345,
+    "random_capture": 1.0
+   }
+  ],
+  "Semantic LR / PCA": [
+   {
+    "nominal_budget": 0.01,
+    "reviewed": 15,
+    "expected_found": 2.0,
+    "actual_budget": 0.010344827586206896,
+    "capture": 0.0392156862745098,
+    "precision": 0.13333333333333333,
+    "random_capture": 0.010344827586206895
+   },
+   {
+    "nominal_budget": 0.02,
+    "reviewed": 30,
+    "expected_found": 2.0,
+    "actual_budget": 0.020689655172413793,
+    "capture": 0.0392156862745098,
+    "precision": 0.06666666666666667,
+    "random_capture": 0.02068965517241379
+   },
+   {
+    "nominal_budget": 0.03,
+    "reviewed": 45,
+    "expected_found": 2.0,
+    "actual_budget": 0.03103448275862069,
+    "capture": 0.0392156862745098,
+    "precision": 0.044444444444444446,
+    "random_capture": 0.03103448275862069
+   },
+   {
+    "nominal_budget": 0.04,
+    "reviewed": 60,
+    "expected_found": 3.0,
+    "actual_budget": 0.041379310344827586,
+    "capture": 0.058823529411764705,
+    "precision": 0.05,
+    "random_capture": 0.04137931034482758
+   },
+   {
+    "nominal_budget": 0.05,
+    "reviewed": 75,
+    "expected_found": 3.0,
+    "actual_budget": 0.05172413793103448,
+    "capture": 0.058823529411764705,
+    "precision": 0.04,
+    "random_capture": 0.051724137931034496
+   },
+   {
+    "nominal_budget": 0.06,
+    "reviewed": 90,
+    "expected_found": 3.0,
+    "actual_budget": 0.06206896551724138,
+    "capture": 0.058823529411764705,
+    "precision": 0.03333333333333333,
+    "random_capture": 0.06206896551724138
+   },
+   {
+    "nominal_budget": 0.07,
+    "reviewed": 105,
+    "expected_found": 3.0,
+    "actual_budget": 0.07241379310344828,
+    "capture": 0.058823529411764705,
+    "precision": 0.02857142857142857,
+    "random_capture": 0.07241379310344828
+   },
+   {
+    "nominal_budget": 0.08,
+    "reviewed": 120,
+    "expected_found": 5.0,
+    "actual_budget": 0.08275862068965517,
+    "capture": 0.09803921568627451,
+    "precision": 0.041666666666666664,
+    "random_capture": 0.08275862068965516
+   },
+   {
+    "nominal_budget": 0.09,
+    "reviewed": 135,
+    "expected_found": 5.0,
+    "actual_budget": 0.09310344827586207,
+    "capture": 0.09803921568627451,
+    "precision": 0.037037037037037035,
+    "random_capture": 0.09310344827586206
+   },
+   {
+    "nominal_budget": 0.1,
+    "reviewed": 145,
+    "expected_found": 5.0,
+    "actual_budget": 0.1,
+    "capture": 0.09803921568627451,
+    "precision": 0.034482758620689655,
+    "random_capture": 0.09999999999999999
+   },
+   {
+    "nominal_budget": 0.11,
+    "reviewed": 160,
+    "expected_found": 5.0,
+    "actual_budget": 0.1103448275862069,
+    "capture": 0.09803921568627451,
+    "precision": 0.03125,
+    "random_capture": 0.1103448275862069
+   },
+   {
+    "nominal_budget": 0.12,
+    "reviewed": 175,
+    "expected_found": 5.0,
+    "actual_budget": 0.1206896551724138,
+    "capture": 0.09803921568627451,
+    "precision": 0.02857142857142857,
+    "random_capture": 0.12068965517241378
+   },
+   {
+    "nominal_budget": 0.13,
+    "reviewed": 190,
+    "expected_found": 5.0,
+    "actual_budget": 0.1310344827586207,
+    "capture": 0.09803921568627451,
+    "precision": 0.02631578947368421,
+    "random_capture": 0.13103448275862067
+   },
+   {
+    "nominal_budget": 0.14,
+    "reviewed": 205,
+    "expected_found": 5.0,
+    "actual_budget": 0.1413793103448276,
+    "capture": 0.09803921568627451,
+    "precision": 0.024390243902439025,
+    "random_capture": 0.1413793103448276
+   },
+   {
+    "nominal_budget": 0.15,
+    "reviewed": 220,
+    "expected_found": 7.0,
+    "actual_budget": 0.15172413793103448,
+    "capture": 0.13725490196078433,
+    "precision": 0.031818181818181815,
+    "random_capture": 0.15172413793103445
+   },
+   {
+    "nominal_budget": 0.16,
+    "reviewed": 235,
+    "expected_found": 8.0,
+    "actual_budget": 0.16206896551724137,
+    "capture": 0.1568627450980392,
+    "precision": 0.03404255319148936,
+    "random_capture": 0.16206896551724137
+   },
+   {
+    "nominal_budget": 0.17,
+    "reviewed": 250,
+    "expected_found": 9.0,
+    "actual_budget": 0.1724137931034483,
+    "capture": 0.17647058823529413,
+    "precision": 0.036,
+    "random_capture": 0.1724137931034483
+   },
+   {
+    "nominal_budget": 0.18,
+    "reviewed": 265,
+    "expected_found": 10.0,
+    "actual_budget": 0.18275862068965518,
+    "capture": 0.19607843137254902,
+    "precision": 0.03773584905660377,
+    "random_capture": 0.1827586206896552
+   },
+   {
+    "nominal_budget": 0.19,
+    "reviewed": 280,
+    "expected_found": 11.0,
+    "actual_budget": 0.19310344827586207,
+    "capture": 0.21568627450980393,
+    "precision": 0.039285714285714285,
+    "random_capture": 0.19310344827586207
+   },
+   {
+    "nominal_budget": 0.2,
+    "reviewed": 290,
+    "expected_found": 11.0,
+    "actual_budget": 0.2,
+    "capture": 0.21568627450980393,
+    "precision": 0.03793103448275862,
+    "random_capture": 0.19999999999999998
+   },
+   {
+    "nominal_budget": 0.21,
+    "reviewed": 305,
+    "expected_found": 11.0,
+    "actual_budget": 0.2103448275862069,
+    "capture": 0.21568627450980393,
+    "precision": 0.036065573770491806,
+    "random_capture": 0.21034482758620687
+   },
+   {
+    "nominal_budget": 0.22,
+    "reviewed": 320,
+    "expected_found": 11.0,
+    "actual_budget": 0.2206896551724138,
+    "capture": 0.21568627450980393,
+    "precision": 0.034375,
+    "random_capture": 0.2206896551724138
+   },
+   {
+    "nominal_budget": 0.23,
+    "reviewed": 335,
+    "expected_found": 12.0,
+    "actual_budget": 0.23103448275862068,
+    "capture": 0.23529411764705882,
+    "precision": 0.03582089552238806,
+    "random_capture": 0.23103448275862065
+   },
+   {
+    "nominal_budget": 0.24,
+    "reviewed": 350,
+    "expected_found": 12.0,
+    "actual_budget": 0.2413793103448276,
+    "capture": 0.23529411764705882,
+    "precision": 0.03428571428571429,
+    "random_capture": 0.24137931034482757
+   },
+   {
+    "nominal_budget": 0.25,
+    "reviewed": 365,
+    "expected_found": 13.0,
+    "actual_budget": 0.2517241379310345,
+    "capture": 0.2549019607843137,
+    "precision": 0.03561643835616438,
+    "random_capture": 0.2517241379310345
+   },
+   {
+    "nominal_budget": 0.26,
+    "reviewed": 380,
+    "expected_found": 13.0,
+    "actual_budget": 0.2620689655172414,
+    "capture": 0.2549019607843137,
+    "precision": 0.034210526315789476,
+    "random_capture": 0.26206896551724135
+   },
+   {
+    "nominal_budget": 0.27,
+    "reviewed": 395,
+    "expected_found": 13.0,
+    "actual_budget": 0.27241379310344827,
+    "capture": 0.2549019607843137,
+    "precision": 0.03291139240506329,
+    "random_capture": 0.27241379310344827
+   },
+   {
+    "nominal_budget": 0.28,
+    "reviewed": 410,
+    "expected_found": 13.0,
+    "actual_budget": 0.2827586206896552,
+    "capture": 0.2549019607843137,
+    "precision": 0.03170731707317073,
+    "random_capture": 0.2827586206896552
+   },
+   {
+    "nominal_budget": 0.29,
+    "reviewed": 425,
+    "expected_found": 15.0,
+    "actual_budget": 0.29310344827586204,
+    "capture": 0.29411764705882354,
+    "precision": 0.03529411764705882,
+    "random_capture": 0.293103448275862
+   },
+   {
+    "nominal_budget": 0.3,
+    "reviewed": 435,
+    "expected_found": 15.0,
+    "actual_budget": 0.3,
+    "capture": 0.29411764705882354,
+    "precision": 0.034482758620689655,
+    "random_capture": 0.3
+   },
+   {
+    "nominal_budget": 0.31,
+    "reviewed": 450,
+    "expected_found": 16.0,
+    "actual_budget": 0.3103448275862069,
+    "capture": 0.3137254901960784,
+    "precision": 0.035555555555555556,
+    "random_capture": 0.3103448275862069
+   },
+   {
+    "nominal_budget": 0.32,
+    "reviewed": 465,
+    "expected_found": 16.0,
+    "actual_budget": 0.32068965517241377,
+    "capture": 0.3137254901960784,
+    "precision": 0.034408602150537634,
+    "random_capture": 0.32068965517241377
+   },
+   {
+    "nominal_budget": 0.33,
+    "reviewed": 480,
+    "expected_found": 16.0,
+    "actual_budget": 0.3310344827586207,
+    "capture": 0.3137254901960784,
+    "precision": 0.03333333333333333,
+    "random_capture": 0.33103448275862063
+   },
+   {
+    "nominal_budget": 0.34,
+    "reviewed": 495,
+    "expected_found": 16.0,
+    "actual_budget": 0.3413793103448276,
+    "capture": 0.3137254901960784,
+    "precision": 0.03232323232323232,
+    "random_capture": 0.3413793103448276
+   },
+   {
+    "nominal_budget": 0.35,
+    "reviewed": 510,
+    "expected_found": 17.0,
+    "actual_budget": 0.35172413793103446,
+    "capture": 0.3333333333333333,
+    "precision": 0.03333333333333333,
+    "random_capture": 0.3517241379310344
+   },
+   {
+    "nominal_budget": 0.36,
+    "reviewed": 525,
+    "expected_found": 19.0,
+    "actual_budget": 0.3620689655172414,
+    "capture": 0.37254901960784315,
+    "precision": 0.03619047619047619,
+    "random_capture": 0.3620689655172414
+   },
+   {
+    "nominal_budget": 0.37,
+    "reviewed": 540,
+    "expected_found": 20.0,
+    "actual_budget": 0.3724137931034483,
+    "capture": 0.39215686274509803,
+    "precision": 0.037037037037037035,
+    "random_capture": 0.37241379310344824
+   },
+   {
+    "nominal_budget": 0.38,
+    "reviewed": 555,
+    "expected_found": 20.0,
+    "actual_budget": 0.38275862068965516,
+    "capture": 0.39215686274509803,
+    "precision": 0.036036036036036036,
+    "random_capture": 0.3827586206896551
+   },
+   {
+    "nominal_budget": 0.39,
+    "reviewed": 570,
+    "expected_found": 22.0,
+    "actual_budget": 0.3931034482758621,
+    "capture": 0.43137254901960786,
+    "precision": 0.03859649122807018,
+    "random_capture": 0.39310344827586213
+   },
+   {
+    "nominal_budget": 0.4,
+    "reviewed": 580,
+    "expected_found": 23.0,
+    "actual_budget": 0.4,
+    "capture": 0.45098039215686275,
+    "precision": 0.039655172413793106,
+    "random_capture": 0.39999999999999997
+   },
+   {
+    "nominal_budget": 0.41,
+    "reviewed": 595,
+    "expected_found": 24.0,
+    "actual_budget": 0.4103448275862069,
+    "capture": 0.47058823529411764,
+    "precision": 0.040336134453781515,
+    "random_capture": 0.41034482758620683
+   },
+   {
+    "nominal_budget": 0.42,
+    "reviewed": 610,
+    "expected_found": 25.0,
+    "actual_budget": 0.4206896551724138,
+    "capture": 0.49019607843137253,
+    "precision": 0.040983606557377046,
+    "random_capture": 0.42068965517241375
+   },
+   {
+    "nominal_budget": 0.43,
+    "reviewed": 625,
+    "expected_found": 25.0,
+    "actual_budget": 0.43103448275862066,
+    "capture": 0.49019607843137253,
+    "precision": 0.04,
+    "random_capture": 0.4310344827586206
+   },
+   {
+    "nominal_budget": 0.44,
+    "reviewed": 640,
+    "expected_found": 25.0,
+    "actual_budget": 0.4413793103448276,
+    "capture": 0.49019607843137253,
+    "precision": 0.0390625,
+    "random_capture": 0.4413793103448276
+   },
+   {
+    "nominal_budget": 0.45,
+    "reviewed": 655,
+    "expected_found": 25.0,
+    "actual_budget": 0.4517241379310345,
+    "capture": 0.49019607843137253,
+    "precision": 0.03816793893129771,
+    "random_capture": 0.4517241379310345
+   },
+   {
+    "nominal_budget": 0.46,
+    "reviewed": 670,
+    "expected_found": 25.0,
+    "actual_budget": 0.46206896551724136,
+    "capture": 0.49019607843137253,
+    "precision": 0.03731343283582089,
+    "random_capture": 0.4620689655172413
+   },
+   {
+    "nominal_budget": 0.47,
+    "reviewed": 685,
+    "expected_found": 25.0,
+    "actual_budget": 0.4724137931034483,
+    "capture": 0.49019607843137253,
+    "precision": 0.0364963503649635,
+    "random_capture": 0.4724137931034483
+   },
+   {
+    "nominal_budget": 0.48,
+    "reviewed": 700,
+    "expected_found": 27.0,
+    "actual_budget": 0.4827586206896552,
+    "capture": 0.5294117647058824,
+    "precision": 0.03857142857142857,
+    "random_capture": 0.48275862068965514
+   },
+   {
+    "nominal_budget": 0.49,
+    "reviewed": 715,
+    "expected_found": 27.0,
+    "actual_budget": 0.49310344827586206,
+    "capture": 0.5294117647058824,
+    "precision": 0.03776223776223776,
+    "random_capture": 0.49310344827586206
+   },
+   {
+    "nominal_budget": 0.5,
+    "reviewed": 725,
+    "expected_found": 28.0,
+    "actual_budget": 0.5,
+    "capture": 0.5490196078431373,
+    "precision": 0.038620689655172416,
+    "random_capture": 0.5
+   },
+   {
+    "nominal_budget": 0.51,
+    "reviewed": 740,
+    "expected_found": 29.0,
+    "actual_budget": 0.5103448275862069,
+    "capture": 0.5686274509803921,
+    "precision": 0.03918918918918919,
+    "random_capture": 0.5103448275862069
+   },
+   {
+    "nominal_budget": 0.52,
+    "reviewed": 755,
+    "expected_found": 29.0,
+    "actual_budget": 0.5206896551724138,
+    "capture": 0.5686274509803921,
+    "precision": 0.038410596026490065,
+    "random_capture": 0.520689655172414
+   },
+   {
+    "nominal_budget": 0.53,
+    "reviewed": 770,
+    "expected_found": 29.0,
+    "actual_budget": 0.5310344827586206,
+    "capture": 0.5686274509803921,
+    "precision": 0.03766233766233766,
+    "random_capture": 0.5310344827586206
+   },
+   {
+    "nominal_budget": 0.54,
+    "reviewed": 785,
+    "expected_found": 30.0,
+    "actual_budget": 0.5413793103448276,
+    "capture": 0.5882352941176471,
+    "precision": 0.03821656050955414,
+    "random_capture": 0.5413793103448276
+   },
+   {
+    "nominal_budget": 0.55,
+    "reviewed": 800,
+    "expected_found": 31.0,
+    "actual_budget": 0.5517241379310345,
+    "capture": 0.6078431372549019,
+    "precision": 0.03875,
+    "random_capture": 0.5517241379310346
+   },
+   {
+    "nominal_budget": 0.56,
+    "reviewed": 815,
+    "expected_found": 31.0,
+    "actual_budget": 0.5620689655172414,
+    "capture": 0.6078431372549019,
+    "precision": 0.03803680981595092,
+    "random_capture": 0.5620689655172414
+   },
+   {
+    "nominal_budget": 0.57,
+    "reviewed": 830,
+    "expected_found": 32.0,
+    "actual_budget": 0.5724137931034483,
+    "capture": 0.6274509803921569,
+    "precision": 0.03855421686746988,
+    "random_capture": 0.5724137931034482
+   },
+   {
+    "nominal_budget": 0.58,
+    "reviewed": 845,
+    "expected_found": 34.0,
+    "actual_budget": 0.5827586206896552,
+    "capture": 0.6666666666666666,
+    "precision": 0.040236686390532544,
+    "random_capture": 0.5827586206896552
+   },
+   {
+    "nominal_budget": 0.59,
+    "reviewed": 860,
+    "expected_found": 34.0,
+    "actual_budget": 0.593103448275862,
+    "capture": 0.6666666666666666,
+    "precision": 0.03953488372093023,
+    "random_capture": 0.593103448275862
+   },
+   {
+    "nominal_budget": 0.6,
+    "reviewed": 870,
+    "expected_found": 34.0,
+    "actual_budget": 0.6,
+    "capture": 0.6666666666666666,
+    "precision": 0.03908045977011494,
+    "random_capture": 0.6
+   },
+   {
+    "nominal_budget": 0.61,
+    "reviewed": 885,
+    "expected_found": 35.0,
+    "actual_budget": 0.6103448275862069,
+    "capture": 0.6862745098039216,
+    "precision": 0.03954802259887006,
+    "random_capture": 0.6103448275862069
+   },
+   {
+    "nominal_budget": 0.62,
+    "reviewed": 900,
+    "expected_found": 36.0,
+    "actual_budget": 0.6206896551724138,
+    "capture": 0.7058823529411765,
+    "precision": 0.04,
+    "random_capture": 0.6206896551724138
+   },
+   {
+    "nominal_budget": 0.63,
+    "reviewed": 915,
+    "expected_found": 36.0,
+    "actual_budget": 0.6310344827586207,
+    "capture": 0.7058823529411765,
+    "precision": 0.03934426229508197,
+    "random_capture": 0.6310344827586206
+   },
+   {
+    "nominal_budget": 0.64,
+    "reviewed": 930,
+    "expected_found": 37.0,
+    "actual_budget": 0.6413793103448275,
+    "capture": 0.7254901960784313,
+    "precision": 0.03978494623655914,
+    "random_capture": 0.6413793103448275
+   },
+   {
+    "nominal_budget": 0.65,
+    "reviewed": 945,
+    "expected_found": 37.0,
+    "actual_budget": 0.6517241379310345,
+    "capture": 0.7254901960784313,
+    "precision": 0.039153439153439155,
+    "random_capture": 0.6517241379310345
+   },
+   {
+    "nominal_budget": 0.66,
+    "reviewed": 960,
+    "expected_found": 37.0,
+    "actual_budget": 0.6620689655172414,
+    "capture": 0.7254901960784313,
+    "precision": 0.03854166666666667,
+    "random_capture": 0.6620689655172413
+   },
+   {
+    "nominal_budget": 0.67,
+    "reviewed": 975,
+    "expected_found": 39.0,
+    "actual_budget": 0.6724137931034483,
+    "capture": 0.7647058823529411,
+    "precision": 0.04,
+    "random_capture": 0.6724137931034482
+   },
+   {
+    "nominal_budget": 0.68,
+    "reviewed": 990,
+    "expected_found": 40.0,
+    "actual_budget": 0.6827586206896552,
+    "capture": 0.7843137254901961,
+    "precision": 0.04040404040404041,
+    "random_capture": 0.6827586206896552
+   },
+   {
+    "nominal_budget": 0.69,
+    "reviewed": 1005,
+    "expected_found": 41.0,
+    "actual_budget": 0.6931034482758621,
+    "capture": 0.803921568627451,
+    "precision": 0.04079601990049751,
+    "random_capture": 0.6931034482758622
+   },
+   {
+    "nominal_budget": 0.7,
+    "reviewed": 1015,
+    "expected_found": 41.0,
+    "actual_budget": 0.7,
+    "capture": 0.803921568627451,
+    "precision": 0.04039408866995074,
+    "random_capture": 0.7000000000000001
+   },
+   {
+    "nominal_budget": 0.71,
+    "reviewed": 1030,
+    "expected_found": 41.0,
+    "actual_budget": 0.7103448275862069,
+    "capture": 0.803921568627451,
+    "precision": 0.039805825242718446,
+    "random_capture": 0.7103448275862068
+   },
+   {
+    "nominal_budget": 0.72,
+    "reviewed": 1045,
+    "expected_found": 41.0,
+    "actual_budget": 0.7206896551724138,
+    "capture": 0.803921568627451,
+    "precision": 0.03923444976076555,
+    "random_capture": 0.7206896551724138
+   },
+   {
+    "nominal_budget": 0.73,
+    "reviewed": 1060,
+    "expected_found": 41.0,
+    "actual_budget": 0.7310344827586207,
+    "capture": 0.803921568627451,
+    "precision": 0.038679245283018866,
+    "random_capture": 0.7310344827586208
+   },
+   {
+    "nominal_budget": 0.74,
+    "reviewed": 1075,
+    "expected_found": 41.0,
+    "actual_budget": 0.7413793103448276,
+    "capture": 0.803921568627451,
+    "precision": 0.03813953488372093,
+    "random_capture": 0.7413793103448276
+   },
+   {
+    "nominal_budget": 0.75,
+    "reviewed": 1090,
+    "expected_found": 43.0,
+    "actual_budget": 0.7517241379310344,
+    "capture": 0.8431372549019608,
+    "precision": 0.03944954128440367,
+    "random_capture": 0.7517241379310344
+   },
+   {
+    "nominal_budget": 0.76,
+    "reviewed": 1105,
+    "expected_found": 43.0,
+    "actual_budget": 0.7620689655172413,
+    "capture": 0.8431372549019608,
+    "precision": 0.03891402714932127,
+    "random_capture": 0.7620689655172415
+   },
+   {
+    "nominal_budget": 0.77,
+    "reviewed": 1120,
+    "expected_found": 43.0,
+    "actual_budget": 0.7724137931034483,
+    "capture": 0.8431372549019608,
+    "precision": 0.038392857142857145,
+    "random_capture": 0.7724137931034483
+   },
+   {
+    "nominal_budget": 0.78,
+    "reviewed": 1135,
+    "expected_found": 43.0,
+    "actual_budget": 0.7827586206896552,
+    "capture": 0.8431372549019608,
+    "precision": 0.03788546255506608,
+    "random_capture": 0.7827586206896552
+   },
+   {
+    "nominal_budget": 0.79,
+    "reviewed": 1150,
+    "expected_found": 43.0,
+    "actual_budget": 0.7931034482758621,
+    "capture": 0.8431372549019608,
+    "precision": 0.03739130434782609,
+    "random_capture": 0.7931034482758621
+   },
+   {
+    "nominal_budget": 0.8,
+    "reviewed": 1160,
+    "expected_found": 43.0,
+    "actual_budget": 0.8,
+    "capture": 0.8431372549019608,
+    "precision": 0.03706896551724138,
+    "random_capture": 0.7999999999999999
+   },
+   {
+    "nominal_budget": 0.81,
+    "reviewed": 1175,
+    "expected_found": 43.0,
+    "actual_budget": 0.8103448275862069,
+    "capture": 0.8431372549019608,
+    "precision": 0.03659574468085106,
+    "random_capture": 0.8103448275862067
+   },
+   {
+    "nominal_budget": 0.82,
+    "reviewed": 1190,
+    "expected_found": 44.0,
+    "actual_budget": 0.8206896551724138,
+    "capture": 0.8627450980392157,
+    "precision": 0.03697478991596639,
+    "random_capture": 0.8206896551724137
+   },
+   {
+    "nominal_budget": 0.83,
+    "reviewed": 1205,
+    "expected_found": 44.0,
+    "actual_budget": 0.8310344827586207,
+    "capture": 0.8627450980392157,
+    "precision": 0.036514522821576766,
+    "random_capture": 0.8310344827586206
+   },
+   {
+    "nominal_budget": 0.84,
+    "reviewed": 1220,
+    "expected_found": 46.0,
+    "actual_budget": 0.8413793103448276,
+    "capture": 0.9019607843137255,
+    "precision": 0.03770491803278689,
+    "random_capture": 0.8413793103448275
+   },
+   {
+    "nominal_budget": 0.85,
+    "reviewed": 1235,
+    "expected_found": 46.0,
+    "actual_budget": 0.8517241379310345,
+    "capture": 0.9019607843137255,
+    "precision": 0.03724696356275304,
+    "random_capture": 0.8517241379310345
+   },
+   {
+    "nominal_budget": 0.86,
+    "reviewed": 1250,
+    "expected_found": 46.0,
+    "actual_budget": 0.8620689655172413,
+    "capture": 0.9019607843137255,
+    "precision": 0.0368,
+    "random_capture": 0.8620689655172412
+   },
+   {
+    "nominal_budget": 0.87,
+    "reviewed": 1265,
+    "expected_found": 46.0,
+    "actual_budget": 0.8724137931034482,
+    "capture": 0.9019607843137255,
+    "precision": 0.03636363636363636,
+    "random_capture": 0.8724137931034482
+   },
+   {
+    "nominal_budget": 0.88,
+    "reviewed": 1280,
+    "expected_found": 47.0,
+    "actual_budget": 0.8827586206896552,
+    "capture": 0.9215686274509803,
+    "precision": 0.03671875,
+    "random_capture": 0.8827586206896552
+   },
+   {
+    "nominal_budget": 0.89,
+    "reviewed": 1295,
+    "expected_found": 47.0,
+    "actual_budget": 0.8931034482758621,
+    "capture": 0.9215686274509803,
+    "precision": 0.036293436293436294,
+    "random_capture": 0.893103448275862
+   },
+   {
+    "nominal_budget": 0.9,
+    "reviewed": 1305,
+    "expected_found": 47.0,
+    "actual_budget": 0.9,
+    "capture": 0.9215686274509803,
+    "precision": 0.03601532567049808,
+    "random_capture": 0.9
+   },
+   {
+    "nominal_budget": 0.91,
+    "reviewed": 1320,
+    "expected_found": 47.0,
+    "actual_budget": 0.9103448275862069,
+    "capture": 0.9215686274509803,
+    "precision": 0.035606060606060606,
+    "random_capture": 0.9103448275862069
+   },
+   {
+    "nominal_budget": 0.92,
+    "reviewed": 1335,
+    "expected_found": 48.0,
+    "actual_budget": 0.9206896551724137,
+    "capture": 0.9411764705882353,
+    "precision": 0.035955056179775284,
+    "random_capture": 0.9206896551724139
+   },
+   {
+    "nominal_budget": 0.93,
+    "reviewed": 1350,
+    "expected_found": 49.0,
+    "actual_budget": 0.9310344827586207,
+    "capture": 0.9607843137254902,
+    "precision": 0.0362962962962963,
+    "random_capture": 0.9310344827586207
+   },
+   {
+    "nominal_budget": 0.94,
+    "reviewed": 1365,
+    "expected_found": 49.0,
+    "actual_budget": 0.9413793103448276,
+    "capture": 0.9607843137254902,
+    "precision": 0.035897435897435895,
+    "random_capture": 0.9413793103448276
+   },
+   {
+    "nominal_budget": 0.95,
+    "reviewed": 1380,
+    "expected_found": 49.0,
+    "actual_budget": 0.9517241379310345,
+    "capture": 0.9607843137254902,
+    "precision": 0.035507246376811595,
+    "random_capture": 0.9517241379310346
+   },
+   {
+    "nominal_budget": 0.96,
+    "reviewed": 1395,
+    "expected_found": 50.0,
+    "actual_budget": 0.9620689655172414,
+    "capture": 0.9803921568627451,
+    "precision": 0.035842293906810034,
+    "random_capture": 0.9620689655172415
+   },
+   {
+    "nominal_budget": 0.97,
+    "reviewed": 1410,
+    "expected_found": 50.0,
+    "actual_budget": 0.9724137931034482,
+    "capture": 0.9803921568627451,
+    "precision": 0.03546099290780142,
+    "random_capture": 0.9724137931034482
+   },
+   {
+    "nominal_budget": 0.98,
+    "reviewed": 1425,
+    "expected_found": 50.0,
+    "actual_budget": 0.9827586206896551,
+    "capture": 0.9803921568627451,
+    "precision": 0.03508771929824561,
+    "random_capture": 0.9827586206896552
+   },
+   {
+    "nominal_budget": 0.99,
+    "reviewed": 1440,
+    "expected_found": 50.0,
+    "actual_budget": 0.993103448275862,
+    "capture": 0.9803921568627451,
+    "precision": 0.034722222222222224,
+    "random_capture": 0.993103448275862
+   },
+   {
+    "nominal_budget": 1.0,
+    "reviewed": 1450,
+    "expected_found": 51.0,
+    "actual_budget": 1.0,
+    "capture": 1.0,
+    "precision": 0.03517241379310345,
+    "random_capture": 1.0
+   }
+  ],
+  "Semantic RBF SVM": [
+   {
+    "nominal_budget": 0.01,
+    "reviewed": 15,
+    "expected_found": 0.0,
+    "actual_budget": 0.010344827586206896,
+    "capture": 0.0,
+    "precision": 0.0,
+    "random_capture": 0.010344827586206895
+   },
+   {
+    "nominal_budget": 0.02,
+    "reviewed": 30,
+    "expected_found": 0.0,
+    "actual_budget": 0.020689655172413793,
+    "capture": 0.0,
+    "precision": 0.0,
+    "random_capture": 0.02068965517241379
+   },
+   {
+    "nominal_budget": 0.03,
+    "reviewed": 45,
+    "expected_found": 2.0,
+    "actual_budget": 0.03103448275862069,
+    "capture": 0.0392156862745098,
+    "precision": 0.044444444444444446,
+    "random_capture": 0.03103448275862069
+   },
+   {
+    "nominal_budget": 0.04,
+    "reviewed": 60,
+    "expected_found": 3.0,
+    "actual_budget": 0.041379310344827586,
+    "capture": 0.058823529411764705,
+    "precision": 0.05,
+    "random_capture": 0.04137931034482758
+   },
+   {
+    "nominal_budget": 0.05,
+    "reviewed": 75,
+    "expected_found": 3.0,
+    "actual_budget": 0.05172413793103448,
+    "capture": 0.058823529411764705,
+    "precision": 0.04,
+    "random_capture": 0.051724137931034496
+   },
+   {
+    "nominal_budget": 0.06,
+    "reviewed": 90,
+    "expected_found": 3.0,
+    "actual_budget": 0.06206896551724138,
+    "capture": 0.058823529411764705,
+    "precision": 0.03333333333333333,
+    "random_capture": 0.06206896551724138
+   },
+   {
+    "nominal_budget": 0.07,
+    "reviewed": 105,
+    "expected_found": 4.0,
+    "actual_budget": 0.07241379310344828,
+    "capture": 0.0784313725490196,
+    "precision": 0.0380952380952381,
+    "random_capture": 0.07241379310344828
+   },
+   {
+    "nominal_budget": 0.08,
+    "reviewed": 120,
+    "expected_found": 5.0,
+    "actual_budget": 0.08275862068965517,
+    "capture": 0.09803921568627451,
+    "precision": 0.041666666666666664,
+    "random_capture": 0.08275862068965516
+   },
+   {
+    "nominal_budget": 0.09,
+    "reviewed": 135,
+    "expected_found": 5.0,
+    "actual_budget": 0.09310344827586207,
+    "capture": 0.09803921568627451,
+    "precision": 0.037037037037037035,
+    "random_capture": 0.09310344827586206
+   },
+   {
+    "nominal_budget": 0.1,
+    "reviewed": 145,
+    "expected_found": 6.0,
+    "actual_budget": 0.1,
+    "capture": 0.11764705882352941,
+    "precision": 0.041379310344827586,
+    "random_capture": 0.09999999999999999
+   },
+   {
+    "nominal_budget": 0.11,
+    "reviewed": 160,
+    "expected_found": 6.0,
+    "actual_budget": 0.1103448275862069,
+    "capture": 0.11764705882352941,
+    "precision": 0.0375,
+    "random_capture": 0.1103448275862069
+   },
+   {
+    "nominal_budget": 0.12,
+    "reviewed": 175,
+    "expected_found": 6.0,
+    "actual_budget": 0.1206896551724138,
+    "capture": 0.11764705882352941,
+    "precision": 0.03428571428571429,
+    "random_capture": 0.12068965517241378
+   },
+   {
+    "nominal_budget": 0.13,
+    "reviewed": 190,
+    "expected_found": 6.0,
+    "actual_budget": 0.1310344827586207,
+    "capture": 0.11764705882352941,
+    "precision": 0.031578947368421054,
+    "random_capture": 0.13103448275862067
+   },
+   {
+    "nominal_budget": 0.14,
+    "reviewed": 205,
+    "expected_found": 6.0,
+    "actual_budget": 0.1413793103448276,
+    "capture": 0.11764705882352941,
+    "precision": 0.02926829268292683,
+    "random_capture": 0.1413793103448276
+   },
+   {
+    "nominal_budget": 0.15,
+    "reviewed": 220,
+    "expected_found": 6.0,
+    "actual_budget": 0.15172413793103448,
+    "capture": 0.11764705882352941,
+    "precision": 0.02727272727272727,
+    "random_capture": 0.15172413793103445
+   },
+   {
+    "nominal_budget": 0.16,
+    "reviewed": 235,
+    "expected_found": 6.0,
+    "actual_budget": 0.16206896551724137,
+    "capture": 0.11764705882352941,
+    "precision": 0.02553191489361702,
+    "random_capture": 0.16206896551724137
+   },
+   {
+    "nominal_budget": 0.17,
+    "reviewed": 250,
+    "expected_found": 7.0,
+    "actual_budget": 0.1724137931034483,
+    "capture": 0.13725490196078433,
+    "precision": 0.028,
+    "random_capture": 0.1724137931034483
+   },
+   {
+    "nominal_budget": 0.18,
+    "reviewed": 265,
+    "expected_found": 9.0,
+    "actual_budget": 0.18275862068965518,
+    "capture": 0.17647058823529413,
+    "precision": 0.033962264150943396,
+    "random_capture": 0.1827586206896552
+   },
+   {
+    "nominal_budget": 0.19,
+    "reviewed": 280,
+    "expected_found": 9.0,
+    "actual_budget": 0.19310344827586207,
+    "capture": 0.17647058823529413,
+    "precision": 0.03214285714285714,
+    "random_capture": 0.19310344827586207
+   },
+   {
+    "nominal_budget": 0.2,
+    "reviewed": 290,
+    "expected_found": 9.0,
+    "actual_budget": 0.2,
+    "capture": 0.17647058823529413,
+    "precision": 0.03103448275862069,
+    "random_capture": 0.19999999999999998
+   },
+   {
+    "nominal_budget": 0.21,
+    "reviewed": 305,
+    "expected_found": 9.0,
+    "actual_budget": 0.2103448275862069,
+    "capture": 0.17647058823529413,
+    "precision": 0.029508196721311476,
+    "random_capture": 0.21034482758620687
+   },
+   {
+    "nominal_budget": 0.22,
+    "reviewed": 320,
+    "expected_found": 9.0,
+    "actual_budget": 0.2206896551724138,
+    "capture": 0.17647058823529413,
+    "precision": 0.028125,
+    "random_capture": 0.2206896551724138
+   },
+   {
+    "nominal_budget": 0.23,
+    "reviewed": 335,
+    "expected_found": 10.0,
+    "actual_budget": 0.23103448275862068,
+    "capture": 0.19607843137254902,
+    "precision": 0.029850746268656716,
+    "random_capture": 0.23103448275862065
+   },
+   {
+    "nominal_budget": 0.24,
+    "reviewed": 350,
+    "expected_found": 11.0,
+    "actual_budget": 0.2413793103448276,
+    "capture": 0.21568627450980393,
+    "precision": 0.03142857142857143,
+    "random_capture": 0.24137931034482757
+   },
+   {
+    "nominal_budget": 0.25,
+    "reviewed": 365,
+    "expected_found": 12.0,
+    "actual_budget": 0.2517241379310345,
+    "capture": 0.23529411764705882,
+    "precision": 0.03287671232876712,
+    "random_capture": 0.2517241379310345
+   },
+   {
+    "nominal_budget": 0.26,
+    "reviewed": 380,
+    "expected_found": 12.0,
+    "actual_budget": 0.2620689655172414,
+    "capture": 0.23529411764705882,
+    "precision": 0.031578947368421054,
+    "random_capture": 0.26206896551724135
+   },
+   {
+    "nominal_budget": 0.27,
+    "reviewed": 395,
+    "expected_found": 13.0,
+    "actual_budget": 0.27241379310344827,
+    "capture": 0.2549019607843137,
+    "precision": 0.03291139240506329,
+    "random_capture": 0.27241379310344827
+   },
+   {
+    "nominal_budget": 0.28,
+    "reviewed": 410,
+    "expected_found": 13.0,
+    "actual_budget": 0.2827586206896552,
+    "capture": 0.2549019607843137,
+    "precision": 0.03170731707317073,
+    "random_capture": 0.2827586206896552
+   },
+   {
+    "nominal_budget": 0.29,
+    "reviewed": 425,
+    "expected_found": 13.0,
+    "actual_budget": 0.29310344827586204,
+    "capture": 0.2549019607843137,
+    "precision": 0.03058823529411765,
+    "random_capture": 0.293103448275862
+   },
+   {
+    "nominal_budget": 0.3,
+    "reviewed": 435,
+    "expected_found": 14.0,
+    "actual_budget": 0.3,
+    "capture": 0.27450980392156865,
+    "precision": 0.03218390804597701,
+    "random_capture": 0.3
+   },
+   {
+    "nominal_budget": 0.31,
+    "reviewed": 450,
+    "expected_found": 14.0,
+    "actual_budget": 0.3103448275862069,
+    "capture": 0.27450980392156865,
+    "precision": 0.03111111111111111,
+    "random_capture": 0.3103448275862069
+   },
+   {
+    "nominal_budget": 0.32,
+    "reviewed": 465,
+    "expected_found": 15.0,
+    "actual_budget": 0.32068965517241377,
+    "capture": 0.29411764705882354,
+    "precision": 0.03225806451612903,
+    "random_capture": 0.32068965517241377
+   },
+   {
+    "nominal_budget": 0.33,
+    "reviewed": 480,
+    "expected_found": 15.0,
+    "actual_budget": 0.3310344827586207,
+    "capture": 0.29411764705882354,
+    "precision": 0.03125,
+    "random_capture": 0.33103448275862063
+   },
+   {
+    "nominal_budget": 0.34,
+    "reviewed": 495,
+    "expected_found": 18.0,
+    "actual_budget": 0.3413793103448276,
+    "capture": 0.35294117647058826,
+    "precision": 0.03636363636363636,
+    "random_capture": 0.3413793103448276
+   },
+   {
+    "nominal_budget": 0.35,
+    "reviewed": 510,
+    "expected_found": 18.0,
+    "actual_budget": 0.35172413793103446,
+    "capture": 0.35294117647058826,
+    "precision": 0.03529411764705882,
+    "random_capture": 0.3517241379310344
+   },
+   {
+    "nominal_budget": 0.36,
+    "reviewed": 525,
+    "expected_found": 19.0,
+    "actual_budget": 0.3620689655172414,
+    "capture": 0.37254901960784315,
+    "precision": 0.03619047619047619,
+    "random_capture": 0.3620689655172414
+   },
+   {
+    "nominal_budget": 0.37,
+    "reviewed": 540,
+    "expected_found": 20.0,
+    "actual_budget": 0.3724137931034483,
+    "capture": 0.39215686274509803,
+    "precision": 0.037037037037037035,
+    "random_capture": 0.37241379310344824
+   },
+   {
+    "nominal_budget": 0.38,
+    "reviewed": 555,
+    "expected_found": 21.0,
+    "actual_budget": 0.38275862068965516,
+    "capture": 0.4117647058823529,
+    "precision": 0.03783783783783784,
+    "random_capture": 0.3827586206896551
+   },
+   {
+    "nominal_budget": 0.39,
+    "reviewed": 570,
+    "expected_found": 21.0,
+    "actual_budget": 0.3931034482758621,
+    "capture": 0.4117647058823529,
+    "precision": 0.03684210526315789,
+    "random_capture": 0.39310344827586213
+   },
+   {
+    "nominal_budget": 0.4,
+    "reviewed": 580,
+    "expected_found": 22.0,
+    "actual_budget": 0.4,
+    "capture": 0.43137254901960786,
+    "precision": 0.03793103448275862,
+    "random_capture": 0.39999999999999997
+   },
+   {
+    "nominal_budget": 0.41,
+    "reviewed": 595,
+    "expected_found": 23.0,
+    "actual_budget": 0.4103448275862069,
+    "capture": 0.45098039215686275,
+    "precision": 0.03865546218487395,
+    "random_capture": 0.41034482758620683
+   },
+   {
+    "nominal_budget": 0.42,
+    "reviewed": 610,
+    "expected_found": 24.0,
+    "actual_budget": 0.4206896551724138,
+    "capture": 0.47058823529411764,
+    "precision": 0.03934426229508197,
+    "random_capture": 0.42068965517241375
+   },
+   {
+    "nominal_budget": 0.43,
+    "reviewed": 625,
+    "expected_found": 24.0,
+    "actual_budget": 0.43103448275862066,
+    "capture": 0.47058823529411764,
+    "precision": 0.0384,
+    "random_capture": 0.4310344827586206
+   },
+   {
+    "nominal_budget": 0.44,
+    "reviewed": 640,
+    "expected_found": 24.0,
+    "actual_budget": 0.4413793103448276,
+    "capture": 0.47058823529411764,
+    "precision": 0.0375,
+    "random_capture": 0.4413793103448276
+   },
+   {
+    "nominal_budget": 0.45,
+    "reviewed": 655,
+    "expected_found": 26.0,
+    "actual_budget": 0.4517241379310345,
+    "capture": 0.5098039215686274,
+    "precision": 0.03969465648854962,
+    "random_capture": 0.4517241379310345
+   },
+   {
+    "nominal_budget": 0.46,
+    "reviewed": 670,
+    "expected_found": 27.0,
+    "actual_budget": 0.46206896551724136,
+    "capture": 0.5294117647058824,
+    "precision": 0.04029850746268657,
+    "random_capture": 0.4620689655172413
+   },
+   {
+    "nominal_budget": 0.47,
+    "reviewed": 685,
+    "expected_found": 27.0,
+    "actual_budget": 0.4724137931034483,
+    "capture": 0.5294117647058824,
+    "precision": 0.03941605839416058,
+    "random_capture": 0.4724137931034483
+   },
+   {
+    "nominal_budget": 0.48,
+    "reviewed": 700,
+    "expected_found": 28.0,
+    "actual_budget": 0.4827586206896552,
+    "capture": 0.5490196078431373,
+    "precision": 0.04,
+    "random_capture": 0.48275862068965514
+   },
+   {
+    "nominal_budget": 0.49,
+    "reviewed": 715,
+    "expected_found": 28.0,
+    "actual_budget": 0.49310344827586206,
+    "capture": 0.5490196078431373,
+    "precision": 0.039160839160839164,
+    "random_capture": 0.49310344827586206
+   },
+   {
+    "nominal_budget": 0.5,
+    "reviewed": 725,
+    "expected_found": 28.0,
+    "actual_budget": 0.5,
+    "capture": 0.5490196078431373,
+    "precision": 0.038620689655172416,
+    "random_capture": 0.5
+   },
+   {
+    "nominal_budget": 0.51,
+    "reviewed": 740,
+    "expected_found": 28.0,
+    "actual_budget": 0.5103448275862069,
+    "capture": 0.5490196078431373,
+    "precision": 0.03783783783783784,
+    "random_capture": 0.5103448275862069
+   },
+   {
+    "nominal_budget": 0.52,
+    "reviewed": 755,
+    "expected_found": 28.0,
+    "actual_budget": 0.5206896551724138,
+    "capture": 0.5490196078431373,
+    "precision": 0.03708609271523179,
+    "random_capture": 0.520689655172414
+   },
+   {
+    "nominal_budget": 0.53,
+    "reviewed": 770,
+    "expected_found": 30.0,
+    "actual_budget": 0.5310344827586206,
+    "capture": 0.5882352941176471,
+    "precision": 0.03896103896103896,
+    "random_capture": 0.5310344827586206
+   },
+   {
+    "nominal_budget": 0.54,
+    "reviewed": 785,
+    "expected_found": 31.0,
+    "actual_budget": 0.5413793103448276,
+    "capture": 0.6078431372549019,
+    "precision": 0.03949044585987261,
+    "random_capture": 0.5413793103448276
+   },
+   {
+    "nominal_budget": 0.55,
+    "reviewed": 800,
+    "expected_found": 31.0,
+    "actual_budget": 0.5517241379310345,
+    "capture": 0.6078431372549019,
+    "precision": 0.03875,
+    "random_capture": 0.5517241379310346
+   },
+   {
+    "nominal_budget": 0.56,
+    "reviewed": 815,
+    "expected_found": 32.0,
+    "actual_budget": 0.5620689655172414,
+    "capture": 0.6274509803921569,
+    "precision": 0.0392638036809816,
+    "random_capture": 0.5620689655172414
+   },
+   {
+    "nominal_budget": 0.57,
+    "reviewed": 830,
+    "expected_found": 33.0,
+    "actual_budget": 0.5724137931034483,
+    "capture": 0.6470588235294118,
+    "precision": 0.03975903614457831,
+    "random_capture": 0.5724137931034482
+   },
+   {
+    "nominal_budget": 0.58,
+    "reviewed": 845,
+    "expected_found": 34.0,
+    "actual_budget": 0.5827586206896552,
+    "capture": 0.6666666666666666,
+    "precision": 0.040236686390532544,
+    "random_capture": 0.5827586206896552
+   },
+   {
+    "nominal_budget": 0.59,
+    "reviewed": 860,
+    "expected_found": 34.0,
+    "actual_budget": 0.593103448275862,
+    "capture": 0.6666666666666666,
+    "precision": 0.03953488372093023,
+    "random_capture": 0.593103448275862
+   },
+   {
+    "nominal_budget": 0.6,
+    "reviewed": 870,
+    "expected_found": 34.0,
+    "actual_budget": 0.6,
+    "capture": 0.6666666666666666,
+    "precision": 0.03908045977011494,
+    "random_capture": 0.6
+   },
+   {
+    "nominal_budget": 0.61,
+    "reviewed": 885,
+    "expected_found": 35.0,
+    "actual_budget": 0.6103448275862069,
+    "capture": 0.6862745098039216,
+    "precision": 0.03954802259887006,
+    "random_capture": 0.6103448275862069
+   },
+   {
+    "nominal_budget": 0.62,
+    "reviewed": 900,
+    "expected_found": 35.0,
+    "actual_budget": 0.6206896551724138,
+    "capture": 0.6862745098039216,
+    "precision": 0.03888888888888889,
+    "random_capture": 0.6206896551724138
+   },
+   {
+    "nominal_budget": 0.63,
+    "reviewed": 915,
+    "expected_found": 37.0,
+    "actual_budget": 0.6310344827586207,
+    "capture": 0.7254901960784313,
+    "precision": 0.040437158469945354,
+    "random_capture": 0.6310344827586206
+   },
+   {
+    "nominal_budget": 0.64,
+    "reviewed": 930,
+    "expected_found": 38.0,
+    "actual_budget": 0.6413793103448275,
+    "capture": 0.7450980392156863,
+    "precision": 0.04086021505376344,
+    "random_capture": 0.6413793103448275
+   },
+   {
+    "nominal_budget": 0.65,
+    "reviewed": 945,
+    "expected_found": 38.0,
+    "actual_budget": 0.6517241379310345,
+    "capture": 0.7450980392156863,
+    "precision": 0.04021164021164021,
+    "random_capture": 0.6517241379310345
+   },
+   {
+    "nominal_budget": 0.66,
+    "reviewed": 960,
+    "expected_found": 38.0,
+    "actual_budget": 0.6620689655172414,
+    "capture": 0.7450980392156863,
+    "precision": 0.03958333333333333,
+    "random_capture": 0.6620689655172413
+   },
+   {
+    "nominal_budget": 0.67,
+    "reviewed": 975,
+    "expected_found": 38.0,
+    "actual_budget": 0.6724137931034483,
+    "capture": 0.7450980392156863,
+    "precision": 0.038974358974358976,
+    "random_capture": 0.6724137931034482
+   },
+   {
+    "nominal_budget": 0.68,
+    "reviewed": 990,
+    "expected_found": 38.0,
+    "actual_budget": 0.6827586206896552,
+    "capture": 0.7450980392156863,
+    "precision": 0.03838383838383838,
+    "random_capture": 0.6827586206896552
+   },
+   {
+    "nominal_budget": 0.69,
+    "reviewed": 1005,
+    "expected_found": 38.0,
+    "actual_budget": 0.6931034482758621,
+    "capture": 0.7450980392156863,
+    "precision": 0.03781094527363184,
+    "random_capture": 0.6931034482758622
+   },
+   {
+    "nominal_budget": 0.7,
+    "reviewed": 1015,
+    "expected_found": 38.0,
+    "actual_budget": 0.7,
+    "capture": 0.7450980392156863,
+    "precision": 0.0374384236453202,
+    "random_capture": 0.7000000000000001
+   },
+   {
+    "nominal_budget": 0.71,
+    "reviewed": 1030,
+    "expected_found": 39.0,
+    "actual_budget": 0.7103448275862069,
+    "capture": 0.7647058823529411,
+    "precision": 0.037864077669902914,
+    "random_capture": 0.7103448275862068
+   },
+   {
+    "nominal_budget": 0.72,
+    "reviewed": 1045,
+    "expected_found": 39.0,
+    "actual_budget": 0.7206896551724138,
+    "capture": 0.7647058823529411,
+    "precision": 0.03732057416267943,
+    "random_capture": 0.7206896551724138
+   },
+   {
+    "nominal_budget": 0.73,
+    "reviewed": 1060,
+    "expected_found": 40.0,
+    "actual_budget": 0.7310344827586207,
+    "capture": 0.7843137254901961,
+    "precision": 0.03773584905660377,
+    "random_capture": 0.7310344827586208
+   },
+   {
+    "nominal_budget": 0.74,
+    "reviewed": 1075,
+    "expected_found": 40.0,
+    "actual_budget": 0.7413793103448276,
+    "capture": 0.7843137254901961,
+    "precision": 0.037209302325581395,
+    "random_capture": 0.7413793103448276
+   },
+   {
+    "nominal_budget": 0.75,
+    "reviewed": 1090,
+    "expected_found": 41.0,
+    "actual_budget": 0.7517241379310344,
+    "capture": 0.803921568627451,
+    "precision": 0.03761467889908257,
+    "random_capture": 0.7517241379310344
+   },
+   {
+    "nominal_budget": 0.76,
+    "reviewed": 1105,
+    "expected_found": 41.0,
+    "actual_budget": 0.7620689655172413,
+    "capture": 0.803921568627451,
+    "precision": 0.037104072398190045,
+    "random_capture": 0.7620689655172415
+   },
+   {
+    "nominal_budget": 0.77,
+    "reviewed": 1120,
+    "expected_found": 42.0,
+    "actual_budget": 0.7724137931034483,
+    "capture": 0.8235294117647058,
+    "precision": 0.0375,
+    "random_capture": 0.7724137931034483
+   },
+   {
+    "nominal_budget": 0.78,
+    "reviewed": 1135,
+    "expected_found": 43.0,
+    "actual_budget": 0.7827586206896552,
+    "capture": 0.8431372549019608,
+    "precision": 0.03788546255506608,
+    "random_capture": 0.7827586206896552
+   },
+   {
+    "nominal_budget": 0.79,
+    "reviewed": 1150,
+    "expected_found": 44.0,
+    "actual_budget": 0.7931034482758621,
+    "capture": 0.8627450980392157,
+    "precision": 0.03826086956521739,
+    "random_capture": 0.7931034482758621
+   },
+   {
+    "nominal_budget": 0.8,
+    "reviewed": 1160,
+    "expected_found": 45.0,
+    "actual_budget": 0.8,
+    "capture": 0.8823529411764706,
+    "precision": 0.03879310344827586,
+    "random_capture": 0.7999999999999999
+   },
+   {
+    "nominal_budget": 0.81,
+    "reviewed": 1175,
+    "expected_found": 45.0,
+    "actual_budget": 0.8103448275862069,
+    "capture": 0.8823529411764706,
+    "precision": 0.03829787234042553,
+    "random_capture": 0.8103448275862067
+   },
+   {
+    "nominal_budget": 0.82,
+    "reviewed": 1190,
+    "expected_found": 46.0,
+    "actual_budget": 0.8206896551724138,
+    "capture": 0.9019607843137255,
+    "precision": 0.03865546218487395,
+    "random_capture": 0.8206896551724137
+   },
+   {
+    "nominal_budget": 0.83,
+    "reviewed": 1205,
+    "expected_found": 47.0,
+    "actual_budget": 0.8310344827586207,
+    "capture": 0.9215686274509803,
+    "precision": 0.03900414937759336,
+    "random_capture": 0.8310344827586206
+   },
+   {
+    "nominal_budget": 0.84,
+    "reviewed": 1220,
+    "expected_found": 47.0,
+    "actual_budget": 0.8413793103448276,
+    "capture": 0.9215686274509803,
+    "precision": 0.038524590163934426,
+    "random_capture": 0.8413793103448275
+   },
+   {
+    "nominal_budget": 0.85,
+    "reviewed": 1235,
+    "expected_found": 47.0,
+    "actual_budget": 0.8517241379310345,
+    "capture": 0.9215686274509803,
+    "precision": 0.03805668016194332,
+    "random_capture": 0.8517241379310345
+   },
+   {
+    "nominal_budget": 0.86,
+    "reviewed": 1250,
+    "expected_found": 47.0,
+    "actual_budget": 0.8620689655172413,
+    "capture": 0.9215686274509803,
+    "precision": 0.0376,
+    "random_capture": 0.8620689655172412
+   },
+   {
+    "nominal_budget": 0.87,
+    "reviewed": 1265,
+    "expected_found": 48.0,
+    "actual_budget": 0.8724137931034482,
+    "capture": 0.9411764705882353,
+    "precision": 0.037944664031620556,
+    "random_capture": 0.8724137931034482
+   },
+   {
+    "nominal_budget": 0.88,
+    "reviewed": 1280,
+    "expected_found": 48.0,
+    "actual_budget": 0.8827586206896552,
+    "capture": 0.9411764705882353,
+    "precision": 0.0375,
+    "random_capture": 0.8827586206896552
+   },
+   {
+    "nominal_budget": 0.89,
+    "reviewed": 1295,
+    "expected_found": 49.0,
+    "actual_budget": 0.8931034482758621,
+    "capture": 0.9607843137254902,
+    "precision": 0.03783783783783784,
+    "random_capture": 0.893103448275862
+   },
+   {
+    "nominal_budget": 0.9,
+    "reviewed": 1305,
+    "expected_found": 49.0,
+    "actual_budget": 0.9,
+    "capture": 0.9607843137254902,
+    "precision": 0.037547892720306515,
+    "random_capture": 0.9
+   },
+   {
+    "nominal_budget": 0.91,
+    "reviewed": 1320,
+    "expected_found": 49.0,
+    "actual_budget": 0.9103448275862069,
+    "capture": 0.9607843137254902,
+    "precision": 0.037121212121212124,
+    "random_capture": 0.9103448275862069
+   },
+   {
+    "nominal_budget": 0.92,
+    "reviewed": 1335,
+    "expected_found": 49.0,
+    "actual_budget": 0.9206896551724137,
+    "capture": 0.9607843137254902,
+    "precision": 0.03670411985018727,
+    "random_capture": 0.9206896551724139
+   },
+   {
+    "nominal_budget": 0.93,
+    "reviewed": 1350,
+    "expected_found": 50.0,
+    "actual_budget": 0.9310344827586207,
+    "capture": 0.9803921568627451,
+    "precision": 0.037037037037037035,
+    "random_capture": 0.9310344827586207
+   },
+   {
+    "nominal_budget": 0.94,
+    "reviewed": 1365,
+    "expected_found": 50.0,
+    "actual_budget": 0.9413793103448276,
+    "capture": 0.9803921568627451,
+    "precision": 0.03663003663003663,
+    "random_capture": 0.9413793103448276
+   },
+   {
+    "nominal_budget": 0.95,
+    "reviewed": 1380,
+    "expected_found": 50.0,
+    "actual_budget": 0.9517241379310345,
+    "capture": 0.9803921568627451,
+    "precision": 0.036231884057971016,
+    "random_capture": 0.9517241379310346
+   },
+   {
+    "nominal_budget": 0.96,
+    "reviewed": 1395,
+    "expected_found": 51.0,
+    "actual_budget": 0.9620689655172414,
+    "capture": 1.0,
+    "precision": 0.03655913978494624,
+    "random_capture": 0.9620689655172415
+   },
+   {
+    "nominal_budget": 0.97,
+    "reviewed": 1410,
+    "expected_found": 51.0,
+    "actual_budget": 0.9724137931034482,
+    "capture": 1.0,
+    "precision": 0.036170212765957444,
+    "random_capture": 0.9724137931034482
+   },
+   {
+    "nominal_budget": 0.98,
+    "reviewed": 1425,
+    "expected_found": 51.0,
+    "actual_budget": 0.9827586206896551,
+    "capture": 1.0,
+    "precision": 0.035789473684210524,
+    "random_capture": 0.9827586206896552
+   },
+   {
+    "nominal_budget": 0.99,
+    "reviewed": 1440,
+    "expected_found": 51.0,
+    "actual_budget": 0.993103448275862,
+    "capture": 1.0,
+    "precision": 0.035416666666666666,
+    "random_capture": 0.993103448275862
+   },
+   {
+    "nominal_budget": 1.0,
+    "reviewed": 1450,
+    "expected_found": 51.0,
+    "actual_budget": 1.0,
+    "capture": 1.0,
+    "precision": 0.03517241379310345,
+    "random_capture": 1.0
+   }
+  ],
+  "Extra Trees": [
+   {
+    "nominal_budget": 0.01,
+    "reviewed": 15,
+    "expected_found": 1.0,
+    "actual_budget": 0.010344827586206896,
+    "capture": 0.0196078431372549,
+    "precision": 0.06666666666666667,
+    "random_capture": 0.010344827586206895
+   },
+   {
+    "nominal_budget": 0.02,
+    "reviewed": 30,
+    "expected_found": 1.0,
+    "actual_budget": 0.020689655172413793,
+    "capture": 0.0196078431372549,
+    "precision": 0.03333333333333333,
+    "random_capture": 0.02068965517241379
+   },
+   {
+    "nominal_budget": 0.03,
+    "reviewed": 45,
+    "expected_found": 2.0,
+    "actual_budget": 0.03103448275862069,
+    "capture": 0.0392156862745098,
+    "precision": 0.044444444444444446,
+    "random_capture": 0.03103448275862069
+   },
+   {
+    "nominal_budget": 0.04,
+    "reviewed": 60,
+    "expected_found": 3.0,
+    "actual_budget": 0.041379310344827586,
+    "capture": 0.058823529411764705,
+    "precision": 0.05,
+    "random_capture": 0.04137931034482758
+   },
+   {
+    "nominal_budget": 0.05,
+    "reviewed": 75,
+    "expected_found": 6.0,
+    "actual_budget": 0.05172413793103448,
+    "capture": 0.11764705882352941,
+    "precision": 0.08,
+    "random_capture": 0.051724137931034496
+   },
+   {
+    "nominal_budget": 0.06,
+    "reviewed": 90,
+    "expected_found": 6.0,
+    "actual_budget": 0.06206896551724138,
+    "capture": 0.11764705882352941,
+    "precision": 0.06666666666666667,
+    "random_capture": 0.06206896551724138
+   },
+   {
+    "nominal_budget": 0.07,
+    "reviewed": 105,
+    "expected_found": 7.0,
+    "actual_budget": 0.07241379310344828,
+    "capture": 0.13725490196078433,
+    "precision": 0.06666666666666667,
+    "random_capture": 0.07241379310344828
+   },
+   {
+    "nominal_budget": 0.08,
+    "reviewed": 120,
+    "expected_found": 9.0,
+    "actual_budget": 0.08275862068965517,
+    "capture": 0.17647058823529413,
+    "precision": 0.075,
+    "random_capture": 0.08275862068965516
+   },
+   {
+    "nominal_budget": 0.09,
+    "reviewed": 135,
+    "expected_found": 11.0,
+    "actual_budget": 0.09310344827586207,
+    "capture": 0.21568627450980393,
+    "precision": 0.08148148148148149,
+    "random_capture": 0.09310344827586206
+   },
+   {
+    "nominal_budget": 0.1,
+    "reviewed": 145,
+    "expected_found": 12.0,
+    "actual_budget": 0.1,
+    "capture": 0.23529411764705882,
+    "precision": 0.08275862068965517,
+    "random_capture": 0.09999999999999999
+   },
+   {
+    "nominal_budget": 0.11,
+    "reviewed": 160,
+    "expected_found": 12.0,
+    "actual_budget": 0.1103448275862069,
+    "capture": 0.23529411764705882,
+    "precision": 0.075,
+    "random_capture": 0.1103448275862069
+   },
+   {
+    "nominal_budget": 0.12,
+    "reviewed": 175,
+    "expected_found": 13.0,
+    "actual_budget": 0.1206896551724138,
+    "capture": 0.2549019607843137,
+    "precision": 0.07428571428571429,
+    "random_capture": 0.12068965517241378
+   },
+   {
+    "nominal_budget": 0.13,
+    "reviewed": 190,
+    "expected_found": 14.0,
+    "actual_budget": 0.1310344827586207,
+    "capture": 0.27450980392156865,
+    "precision": 0.07368421052631578,
+    "random_capture": 0.13103448275862067
+   },
+   {
+    "nominal_budget": 0.14,
+    "reviewed": 205,
+    "expected_found": 16.0,
+    "actual_budget": 0.1413793103448276,
+    "capture": 0.3137254901960784,
+    "precision": 0.07804878048780488,
+    "random_capture": 0.1413793103448276
+   },
+   {
+    "nominal_budget": 0.15,
+    "reviewed": 220,
+    "expected_found": 17.0,
+    "actual_budget": 0.15172413793103448,
+    "capture": 0.3333333333333333,
+    "precision": 0.07727272727272727,
+    "random_capture": 0.15172413793103445
+   },
+   {
+    "nominal_budget": 0.16,
+    "reviewed": 235,
+    "expected_found": 18.0,
+    "actual_budget": 0.16206896551724137,
+    "capture": 0.35294117647058826,
+    "precision": 0.07659574468085106,
+    "random_capture": 0.16206896551724137
+   },
+   {
+    "nominal_budget": 0.17,
+    "reviewed": 250,
+    "expected_found": 18.0,
+    "actual_budget": 0.1724137931034483,
+    "capture": 0.35294117647058826,
+    "precision": 0.072,
+    "random_capture": 0.1724137931034483
+   },
+   {
+    "nominal_budget": 0.18,
+    "reviewed": 265,
+    "expected_found": 19.0,
+    "actual_budget": 0.18275862068965518,
+    "capture": 0.37254901960784315,
+    "precision": 0.07169811320754717,
+    "random_capture": 0.1827586206896552
+   },
+   {
+    "nominal_budget": 0.19,
+    "reviewed": 280,
+    "expected_found": 19.0,
+    "actual_budget": 0.19310344827586207,
+    "capture": 0.37254901960784315,
+    "precision": 0.06785714285714285,
+    "random_capture": 0.19310344827586207
+   },
+   {
+    "nominal_budget": 0.2,
+    "reviewed": 290,
+    "expected_found": 19.0,
+    "actual_budget": 0.2,
+    "capture": 0.37254901960784315,
+    "precision": 0.06551724137931035,
+    "random_capture": 0.19999999999999998
+   },
+   {
+    "nominal_budget": 0.21,
+    "reviewed": 305,
+    "expected_found": 19.0,
+    "actual_budget": 0.2103448275862069,
+    "capture": 0.37254901960784315,
+    "precision": 0.06229508196721312,
+    "random_capture": 0.21034482758620687
+   },
+   {
+    "nominal_budget": 0.22,
+    "reviewed": 320,
+    "expected_found": 20.0,
+    "actual_budget": 0.2206896551724138,
+    "capture": 0.39215686274509803,
+    "precision": 0.0625,
+    "random_capture": 0.2206896551724138
+   },
+   {
+    "nominal_budget": 0.23,
+    "reviewed": 335,
+    "expected_found": 21.0,
+    "actual_budget": 0.23103448275862068,
+    "capture": 0.4117647058823529,
+    "precision": 0.0626865671641791,
+    "random_capture": 0.23103448275862065
+   },
+   {
+    "nominal_budget": 0.24,
+    "reviewed": 350,
+    "expected_found": 21.0,
+    "actual_budget": 0.2413793103448276,
+    "capture": 0.4117647058823529,
+    "precision": 0.06,
+    "random_capture": 0.24137931034482757
+   },
+   {
+    "nominal_budget": 0.25,
+    "reviewed": 365,
+    "expected_found": 22.0,
+    "actual_budget": 0.2517241379310345,
+    "capture": 0.43137254901960786,
+    "precision": 0.06027397260273973,
+    "random_capture": 0.2517241379310345
+   },
+   {
+    "nominal_budget": 0.26,
+    "reviewed": 380,
+    "expected_found": 23.0,
+    "actual_budget": 0.2620689655172414,
+    "capture": 0.45098039215686275,
+    "precision": 0.060526315789473685,
+    "random_capture": 0.26206896551724135
+   },
+   {
+    "nominal_budget": 0.27,
+    "reviewed": 395,
+    "expected_found": 24.0,
+    "actual_budget": 0.27241379310344827,
+    "capture": 0.47058823529411764,
+    "precision": 0.060759493670886074,
+    "random_capture": 0.27241379310344827
+   },
+   {
+    "nominal_budget": 0.28,
+    "reviewed": 410,
+    "expected_found": 25.0,
+    "actual_budget": 0.2827586206896552,
+    "capture": 0.49019607843137253,
+    "precision": 0.06097560975609756,
+    "random_capture": 0.2827586206896552
+   },
+   {
+    "nominal_budget": 0.29,
+    "reviewed": 425,
+    "expected_found": 25.0,
+    "actual_budget": 0.29310344827586204,
+    "capture": 0.49019607843137253,
+    "precision": 0.058823529411764705,
+    "random_capture": 0.293103448275862
+   },
+   {
+    "nominal_budget": 0.3,
+    "reviewed": 435,
+    "expected_found": 25.0,
+    "actual_budget": 0.3,
+    "capture": 0.49019607843137253,
+    "precision": 0.05747126436781609,
+    "random_capture": 0.3
+   },
+   {
+    "nominal_budget": 0.31,
+    "reviewed": 450,
+    "expected_found": 25.0,
+    "actual_budget": 0.3103448275862069,
+    "capture": 0.49019607843137253,
+    "precision": 0.05555555555555555,
+    "random_capture": 0.3103448275862069
+   },
+   {
+    "nominal_budget": 0.32,
+    "reviewed": 465,
+    "expected_found": 25.0,
+    "actual_budget": 0.32068965517241377,
+    "capture": 0.49019607843137253,
+    "precision": 0.053763440860215055,
+    "random_capture": 0.32068965517241377
+   },
+   {
+    "nominal_budget": 0.33,
+    "reviewed": 480,
+    "expected_found": 27.0,
+    "actual_budget": 0.3310344827586207,
+    "capture": 0.5294117647058824,
+    "precision": 0.05625,
+    "random_capture": 0.33103448275862063
+   },
+   {
+    "nominal_budget": 0.34,
+    "reviewed": 495,
+    "expected_found": 29.0,
+    "actual_budget": 0.3413793103448276,
+    "capture": 0.5686274509803921,
+    "precision": 0.05858585858585859,
+    "random_capture": 0.3413793103448276
+   },
+   {
+    "nominal_budget": 0.35,
+    "reviewed": 510,
+    "expected_found": 29.0,
+    "actual_budget": 0.35172413793103446,
+    "capture": 0.5686274509803921,
+    "precision": 0.056862745098039215,
+    "random_capture": 0.3517241379310344
+   },
+   {
+    "nominal_budget": 0.36,
+    "reviewed": 525,
+    "expected_found": 29.0,
+    "actual_budget": 0.3620689655172414,
+    "capture": 0.5686274509803921,
+    "precision": 0.05523809523809524,
+    "random_capture": 0.3620689655172414
+   },
+   {
+    "nominal_budget": 0.37,
+    "reviewed": 540,
+    "expected_found": 29.0,
+    "actual_budget": 0.3724137931034483,
+    "capture": 0.5686274509803921,
+    "precision": 0.053703703703703705,
+    "random_capture": 0.37241379310344824
+   },
+   {
+    "nominal_budget": 0.38,
+    "reviewed": 555,
+    "expected_found": 29.0,
+    "actual_budget": 0.38275862068965516,
+    "capture": 0.5686274509803921,
+    "precision": 0.05225225225225225,
+    "random_capture": 0.3827586206896551
+   },
+   {
+    "nominal_budget": 0.39,
+    "reviewed": 570,
+    "expected_found": 29.0,
+    "actual_budget": 0.3931034482758621,
+    "capture": 0.5686274509803921,
+    "precision": 0.05087719298245614,
+    "random_capture": 0.39310344827586213
+   },
+   {
+    "nominal_budget": 0.4,
+    "reviewed": 580,
+    "expected_found": 30.0,
+    "actual_budget": 0.4,
+    "capture": 0.5882352941176471,
+    "precision": 0.05172413793103448,
+    "random_capture": 0.39999999999999997
+   },
+   {
+    "nominal_budget": 0.41,
+    "reviewed": 595,
+    "expected_found": 30.0,
+    "actual_budget": 0.4103448275862069,
+    "capture": 0.5882352941176471,
+    "precision": 0.05042016806722689,
+    "random_capture": 0.41034482758620683
+   },
+   {
+    "nominal_budget": 0.42,
+    "reviewed": 610,
+    "expected_found": 33.0,
+    "actual_budget": 0.4206896551724138,
+    "capture": 0.6470588235294118,
+    "precision": 0.054098360655737705,
+    "random_capture": 0.42068965517241375
+   },
+   {
+    "nominal_budget": 0.43,
+    "reviewed": 625,
+    "expected_found": 33.0,
+    "actual_budget": 0.43103448275862066,
+    "capture": 0.6470588235294118,
+    "precision": 0.0528,
+    "random_capture": 0.4310344827586206
+   },
+   {
+    "nominal_budget": 0.44,
+    "reviewed": 640,
+    "expected_found": 33.0,
+    "actual_budget": 0.4413793103448276,
+    "capture": 0.6470588235294118,
+    "precision": 0.0515625,
+    "random_capture": 0.4413793103448276
+   },
+   {
+    "nominal_budget": 0.45,
+    "reviewed": 655,
+    "expected_found": 33.0,
+    "actual_budget": 0.4517241379310345,
+    "capture": 0.6470588235294118,
+    "precision": 0.050381679389312976,
+    "random_capture": 0.4517241379310345
+   },
+   {
+    "nominal_budget": 0.46,
+    "reviewed": 670,
+    "expected_found": 33.0,
+    "actual_budget": 0.46206896551724136,
+    "capture": 0.6470588235294118,
+    "precision": 0.049253731343283584,
+    "random_capture": 0.4620689655172413
+   },
+   {
+    "nominal_budget": 0.47,
+    "reviewed": 685,
+    "expected_found": 33.0,
+    "actual_budget": 0.4724137931034483,
+    "capture": 0.6470588235294118,
+    "precision": 0.04817518248175182,
+    "random_capture": 0.4724137931034483
+   },
+   {
+    "nominal_budget": 0.48,
+    "reviewed": 700,
+    "expected_found": 33.0,
+    "actual_budget": 0.4827586206896552,
+    "capture": 0.6470588235294118,
+    "precision": 0.047142857142857146,
+    "random_capture": 0.48275862068965514
+   },
+   {
+    "nominal_budget": 0.49,
+    "reviewed": 715,
+    "expected_found": 34.0,
+    "actual_budget": 0.49310344827586206,
+    "capture": 0.6666666666666666,
+    "precision": 0.04755244755244755,
+    "random_capture": 0.49310344827586206
+   },
+   {
+    "nominal_budget": 0.5,
+    "reviewed": 725,
+    "expected_found": 34.0,
+    "actual_budget": 0.5,
+    "capture": 0.6666666666666666,
+    "precision": 0.04689655172413793,
+    "random_capture": 0.5
+   },
+   {
+    "nominal_budget": 0.51,
+    "reviewed": 740,
+    "expected_found": 37.0,
+    "actual_budget": 0.5103448275862069,
+    "capture": 0.7254901960784313,
+    "precision": 0.05,
+    "random_capture": 0.5103448275862069
+   },
+   {
+    "nominal_budget": 0.52,
+    "reviewed": 755,
+    "expected_found": 38.0,
+    "actual_budget": 0.5206896551724138,
+    "capture": 0.7450980392156863,
+    "precision": 0.05033112582781457,
+    "random_capture": 0.520689655172414
+   },
+   {
+    "nominal_budget": 0.53,
+    "reviewed": 770,
+    "expected_found": 38.0,
+    "actual_budget": 0.5310344827586206,
+    "capture": 0.7450980392156863,
+    "precision": 0.04935064935064935,
+    "random_capture": 0.5310344827586206
+   },
+   {
+    "nominal_budget": 0.54,
+    "reviewed": 785,
+    "expected_found": 38.0,
+    "actual_budget": 0.5413793103448276,
+    "capture": 0.7450980392156863,
+    "precision": 0.048407643312101914,
+    "random_capture": 0.5413793103448276
+   },
+   {
+    "nominal_budget": 0.55,
+    "reviewed": 800,
+    "expected_found": 38.0,
+    "actual_budget": 0.5517241379310345,
+    "capture": 0.7450980392156863,
+    "precision": 0.0475,
+    "random_capture": 0.5517241379310346
+   },
+   {
+    "nominal_budget": 0.56,
+    "reviewed": 815,
+    "expected_found": 38.0,
+    "actual_budget": 0.5620689655172414,
+    "capture": 0.7450980392156863,
+    "precision": 0.046625766871165646,
+    "random_capture": 0.5620689655172414
+   },
+   {
+    "nominal_budget": 0.57,
+    "reviewed": 830,
+    "expected_found": 38.0,
+    "actual_budget": 0.5724137931034483,
+    "capture": 0.7450980392156863,
+    "precision": 0.04578313253012048,
+    "random_capture": 0.5724137931034482
+   },
+   {
+    "nominal_budget": 0.58,
+    "reviewed": 845,
+    "expected_found": 38.0,
+    "actual_budget": 0.5827586206896552,
+    "capture": 0.7450980392156863,
+    "precision": 0.04497041420118343,
+    "random_capture": 0.5827586206896552
+   },
+   {
+    "nominal_budget": 0.59,
+    "reviewed": 860,
+    "expected_found": 38.0,
+    "actual_budget": 0.593103448275862,
+    "capture": 0.7450980392156863,
+    "precision": 0.044186046511627906,
+    "random_capture": 0.593103448275862
+   },
+   {
+    "nominal_budget": 0.6,
+    "reviewed": 870,
+    "expected_found": 38.0,
+    "actual_budget": 0.6,
+    "capture": 0.7450980392156863,
+    "precision": 0.04367816091954023,
+    "random_capture": 0.6
+   },
+   {
+    "nominal_budget": 0.61,
+    "reviewed": 885,
+    "expected_found": 38.0,
+    "actual_budget": 0.6103448275862069,
+    "capture": 0.7450980392156863,
+    "precision": 0.04293785310734463,
+    "random_capture": 0.6103448275862069
+   },
+   {
+    "nominal_budget": 0.62,
+    "reviewed": 900,
+    "expected_found": 38.0,
+    "actual_budget": 0.6206896551724138,
+    "capture": 0.7450980392156863,
+    "precision": 0.042222222222222223,
+    "random_capture": 0.6206896551724138
+   },
+   {
+    "nominal_budget": 0.63,
+    "reviewed": 915,
+    "expected_found": 39.0,
+    "actual_budget": 0.6310344827586207,
+    "capture": 0.7647058823529411,
+    "precision": 0.04262295081967213,
+    "random_capture": 0.6310344827586206
+   },
+   {
+    "nominal_budget": 0.64,
+    "reviewed": 930,
+    "expected_found": 39.0,
+    "actual_budget": 0.6413793103448275,
+    "capture": 0.7647058823529411,
+    "precision": 0.041935483870967745,
+    "random_capture": 0.6413793103448275
+   },
+   {
+    "nominal_budget": 0.65,
+    "reviewed": 945,
+    "expected_found": 39.0,
+    "actual_budget": 0.6517241379310345,
+    "capture": 0.7647058823529411,
+    "precision": 0.04126984126984127,
+    "random_capture": 0.6517241379310345
+   },
+   {
+    "nominal_budget": 0.66,
+    "reviewed": 960,
+    "expected_found": 39.0,
+    "actual_budget": 0.6620689655172414,
+    "capture": 0.7647058823529411,
+    "precision": 0.040625,
+    "random_capture": 0.6620689655172413
+   },
+   {
+    "nominal_budget": 0.67,
+    "reviewed": 975,
+    "expected_found": 39.0,
+    "actual_budget": 0.6724137931034483,
+    "capture": 0.7647058823529411,
+    "precision": 0.04,
+    "random_capture": 0.6724137931034482
+   },
+   {
+    "nominal_budget": 0.68,
+    "reviewed": 990,
+    "expected_found": 40.0,
+    "actual_budget": 0.6827586206896552,
+    "capture": 0.7843137254901961,
+    "precision": 0.04040404040404041,
+    "random_capture": 0.6827586206896552
+   },
+   {
+    "nominal_budget": 0.69,
+    "reviewed": 1005,
+    "expected_found": 40.0,
+    "actual_budget": 0.6931034482758621,
+    "capture": 0.7843137254901961,
+    "precision": 0.03980099502487562,
+    "random_capture": 0.6931034482758622
+   },
+   {
+    "nominal_budget": 0.7,
+    "reviewed": 1015,
+    "expected_found": 40.0,
+    "actual_budget": 0.7,
+    "capture": 0.7843137254901961,
+    "precision": 0.03940886699507389,
+    "random_capture": 0.7000000000000001
+   },
+   {
+    "nominal_budget": 0.71,
+    "reviewed": 1030,
+    "expected_found": 40.0,
+    "actual_budget": 0.7103448275862069,
+    "capture": 0.7843137254901961,
+    "precision": 0.038834951456310676,
+    "random_capture": 0.7103448275862068
+   },
+   {
+    "nominal_budget": 0.72,
+    "reviewed": 1045,
+    "expected_found": 40.0,
+    "actual_budget": 0.7206896551724138,
+    "capture": 0.7843137254901961,
+    "precision": 0.03827751196172249,
+    "random_capture": 0.7206896551724138
+   },
+   {
+    "nominal_budget": 0.73,
+    "reviewed": 1060,
+    "expected_found": 40.0,
+    "actual_budget": 0.7310344827586207,
+    "capture": 0.7843137254901961,
+    "precision": 0.03773584905660377,
+    "random_capture": 0.7310344827586208
+   },
+   {
+    "nominal_budget": 0.74,
+    "reviewed": 1075,
+    "expected_found": 41.0,
+    "actual_budget": 0.7413793103448276,
+    "capture": 0.803921568627451,
+    "precision": 0.03813953488372093,
+    "random_capture": 0.7413793103448276
+   },
+   {
+    "nominal_budget": 0.75,
+    "reviewed": 1090,
+    "expected_found": 41.0,
+    "actual_budget": 0.7517241379310344,
+    "capture": 0.803921568627451,
+    "precision": 0.03761467889908257,
+    "random_capture": 0.7517241379310344
+   },
+   {
+    "nominal_budget": 0.76,
+    "reviewed": 1105,
+    "expected_found": 42.0,
+    "actual_budget": 0.7620689655172413,
+    "capture": 0.8235294117647058,
+    "precision": 0.03800904977375565,
+    "random_capture": 0.7620689655172415
+   },
+   {
+    "nominal_budget": 0.77,
+    "reviewed": 1120,
+    "expected_found": 42.0,
+    "actual_budget": 0.7724137931034483,
+    "capture": 0.8235294117647058,
+    "precision": 0.0375,
+    "random_capture": 0.7724137931034483
+   },
+   {
+    "nominal_budget": 0.78,
+    "reviewed": 1135,
+    "expected_found": 42.0,
+    "actual_budget": 0.7827586206896552,
+    "capture": 0.8235294117647058,
+    "precision": 0.03700440528634361,
+    "random_capture": 0.7827586206896552
+   },
+   {
+    "nominal_budget": 0.79,
+    "reviewed": 1150,
+    "expected_found": 44.0,
+    "actual_budget": 0.7931034482758621,
+    "capture": 0.8627450980392157,
+    "precision": 0.03826086956521739,
+    "random_capture": 0.7931034482758621
+   },
+   {
+    "nominal_budget": 0.8,
+    "reviewed": 1160,
+    "expected_found": 44.0,
+    "actual_budget": 0.8,
+    "capture": 0.8627450980392157,
+    "precision": 0.03793103448275862,
+    "random_capture": 0.7999999999999999
+   },
+   {
+    "nominal_budget": 0.81,
+    "reviewed": 1175,
+    "expected_found": 44.0,
+    "actual_budget": 0.8103448275862069,
+    "capture": 0.8627450980392157,
+    "precision": 0.0374468085106383,
+    "random_capture": 0.8103448275862067
+   },
+   {
+    "nominal_budget": 0.82,
+    "reviewed": 1190,
+    "expected_found": 45.0,
+    "actual_budget": 0.8206896551724138,
+    "capture": 0.8823529411764706,
+    "precision": 0.037815126050420166,
+    "random_capture": 0.8206896551724137
+   },
+   {
+    "nominal_budget": 0.83,
+    "reviewed": 1205,
+    "expected_found": 45.0,
+    "actual_budget": 0.8310344827586207,
+    "capture": 0.8823529411764706,
+    "precision": 0.03734439834024896,
+    "random_capture": 0.8310344827586206
+   },
+   {
+    "nominal_budget": 0.84,
+    "reviewed": 1220,
+    "expected_found": 46.0,
+    "actual_budget": 0.8413793103448276,
+    "capture": 0.9019607843137255,
+    "precision": 0.03770491803278689,
+    "random_capture": 0.8413793103448275
+   },
+   {
+    "nominal_budget": 0.85,
+    "reviewed": 1235,
+    "expected_found": 47.0,
+    "actual_budget": 0.8517241379310345,
+    "capture": 0.9215686274509803,
+    "precision": 0.03805668016194332,
+    "random_capture": 0.8517241379310345
+   },
+   {
+    "nominal_budget": 0.86,
+    "reviewed": 1250,
+    "expected_found": 47.0,
+    "actual_budget": 0.8620689655172413,
+    "capture": 0.9215686274509803,
+    "precision": 0.0376,
+    "random_capture": 0.8620689655172412
+   },
+   {
+    "nominal_budget": 0.87,
+    "reviewed": 1265,
+    "expected_found": 47.0,
+    "actual_budget": 0.8724137931034482,
+    "capture": 0.9215686274509803,
+    "precision": 0.03715415019762846,
+    "random_capture": 0.8724137931034482
+   },
+   {
+    "nominal_budget": 0.88,
+    "reviewed": 1280,
+    "expected_found": 49.0,
+    "actual_budget": 0.8827586206896552,
+    "capture": 0.9607843137254902,
+    "precision": 0.03828125,
+    "random_capture": 0.8827586206896552
+   },
+   {
+    "nominal_budget": 0.89,
+    "reviewed": 1295,
+    "expected_found": 49.0,
+    "actual_budget": 0.8931034482758621,
+    "capture": 0.9607843137254902,
+    "precision": 0.03783783783783784,
+    "random_capture": 0.893103448275862
+   },
+   {
+    "nominal_budget": 0.9,
+    "reviewed": 1305,
+    "expected_found": 49.0,
+    "actual_budget": 0.9,
+    "capture": 0.9607843137254902,
+    "precision": 0.037547892720306515,
+    "random_capture": 0.9
+   },
+   {
+    "nominal_budget": 0.91,
+    "reviewed": 1320,
+    "expected_found": 50.0,
+    "actual_budget": 0.9103448275862069,
+    "capture": 0.9803921568627451,
+    "precision": 0.03787878787878788,
+    "random_capture": 0.9103448275862069
+   },
+   {
+    "nominal_budget": 0.92,
+    "reviewed": 1335,
+    "expected_found": 50.0,
+    "actual_budget": 0.9206896551724137,
+    "capture": 0.9803921568627451,
+    "precision": 0.03745318352059925,
+    "random_capture": 0.9206896551724139
+   },
+   {
+    "nominal_budget": 0.93,
+    "reviewed": 1350,
+    "expected_found": 50.0,
+    "actual_budget": 0.9310344827586207,
+    "capture": 0.9803921568627451,
+    "precision": 0.037037037037037035,
+    "random_capture": 0.9310344827586207
+   },
+   {
+    "nominal_budget": 0.94,
+    "reviewed": 1365,
+    "expected_found": 50.0,
+    "actual_budget": 0.9413793103448276,
+    "capture": 0.9803921568627451,
+    "precision": 0.03663003663003663,
+    "random_capture": 0.9413793103448276
+   },
+   {
+    "nominal_budget": 0.95,
+    "reviewed": 1380,
+    "expected_found": 50.0,
+    "actual_budget": 0.9517241379310345,
+    "capture": 0.9803921568627451,
+    "precision": 0.036231884057971016,
+    "random_capture": 0.9517241379310346
+   },
+   {
+    "nominal_budget": 0.96,
+    "reviewed": 1395,
+    "expected_found": 50.0,
+    "actual_budget": 0.9620689655172414,
+    "capture": 0.9803921568627451,
+    "precision": 0.035842293906810034,
+    "random_capture": 0.9620689655172415
+   },
+   {
+    "nominal_budget": 0.97,
+    "reviewed": 1410,
+    "expected_found": 51.0,
+    "actual_budget": 0.9724137931034482,
+    "capture": 1.0,
+    "precision": 0.036170212765957444,
+    "random_capture": 0.9724137931034482
+   },
+   {
+    "nominal_budget": 0.98,
+    "reviewed": 1425,
+    "expected_found": 51.0,
+    "actual_budget": 0.9827586206896551,
+    "capture": 1.0,
+    "precision": 0.035789473684210524,
+    "random_capture": 0.9827586206896552
+   },
+   {
+    "nominal_budget": 0.99,
+    "reviewed": 1440,
+    "expected_found": 51.0,
+    "actual_budget": 0.993103448275862,
+    "capture": 1.0,
+    "precision": 0.035416666666666666,
+    "random_capture": 0.993103448275862
+   },
+   {
+    "nominal_budget": 1.0,
+    "reviewed": 1450,
+    "expected_found": 51.0,
+    "actual_budget": 1.0,
+    "capture": 1.0,
+    "precision": 0.03517241379310345,
+    "random_capture": 1.0
+   }
+  ],
+  "XGBoost hybrid": [
+   {
+    "nominal_budget": 0.01,
+    "reviewed": 15,
+    "expected_found": 1.0,
+    "actual_budget": 0.010344827586206896,
+    "capture": 0.0196078431372549,
+    "precision": 0.06666666666666667,
+    "random_capture": 0.010344827586206895
+   },
+   {
+    "nominal_budget": 0.02,
+    "reviewed": 30,
+    "expected_found": 2.0,
+    "actual_budget": 0.020689655172413793,
+    "capture": 0.0392156862745098,
+    "precision": 0.06666666666666667,
+    "random_capture": 0.02068965517241379
+   },
+   {
+    "nominal_budget": 0.03,
+    "reviewed": 45,
+    "expected_found": 4.0,
+    "actual_budget": 0.03103448275862069,
+    "capture": 0.0784313725490196,
+    "precision": 0.08888888888888889,
+    "random_capture": 0.03103448275862069
+   },
+   {
+    "nominal_budget": 0.04,
+    "reviewed": 60,
+    "expected_found": 5.0,
+    "actual_budget": 0.041379310344827586,
+    "capture": 0.09803921568627451,
+    "precision": 0.08333333333333333,
+    "random_capture": 0.04137931034482758
+   },
+   {
+    "nominal_budget": 0.05,
+    "reviewed": 75,
+    "expected_found": 6.0,
+    "actual_budget": 0.05172413793103448,
+    "capture": 0.11764705882352941,
+    "precision": 0.08,
+    "random_capture": 0.051724137931034496
+   },
+   {
+    "nominal_budget": 0.06,
+    "reviewed": 90,
+    "expected_found": 6.0,
+    "actual_budget": 0.06206896551724138,
+    "capture": 0.11764705882352941,
+    "precision": 0.06666666666666667,
+    "random_capture": 0.06206896551724138
+   },
+   {
+    "nominal_budget": 0.07,
+    "reviewed": 105,
+    "expected_found": 7.0,
+    "actual_budget": 0.07241379310344828,
+    "capture": 0.13725490196078433,
+    "precision": 0.06666666666666667,
+    "random_capture": 0.07241379310344828
+   },
+   {
+    "nominal_budget": 0.08,
+    "reviewed": 120,
+    "expected_found": 9.0,
+    "actual_budget": 0.08275862068965517,
+    "capture": 0.17647058823529413,
+    "precision": 0.075,
+    "random_capture": 0.08275862068965516
+   },
+   {
+    "nominal_budget": 0.09,
+    "reviewed": 135,
+    "expected_found": 9.0,
+    "actual_budget": 0.09310344827586207,
+    "capture": 0.17647058823529413,
+    "precision": 0.06666666666666667,
+    "random_capture": 0.09310344827586206
+   },
+   {
+    "nominal_budget": 0.1,
+    "reviewed": 145,
+    "expected_found": 10.0,
+    "actual_budget": 0.1,
+    "capture": 0.19607843137254902,
+    "precision": 0.06896551724137931,
+    "random_capture": 0.09999999999999999
+   },
+   {
+    "nominal_budget": 0.11,
+    "reviewed": 160,
+    "expected_found": 11.0,
+    "actual_budget": 0.1103448275862069,
+    "capture": 0.21568627450980393,
+    "precision": 0.06875,
+    "random_capture": 0.1103448275862069
+   },
+   {
+    "nominal_budget": 0.12,
+    "reviewed": 175,
+    "expected_found": 11.0,
+    "actual_budget": 0.1206896551724138,
+    "capture": 0.21568627450980393,
+    "precision": 0.06285714285714286,
+    "random_capture": 0.12068965517241378
+   },
+   {
+    "nominal_budget": 0.13,
+    "reviewed": 190,
+    "expected_found": 11.0,
+    "actual_budget": 0.1310344827586207,
+    "capture": 0.21568627450980393,
+    "precision": 0.05789473684210526,
+    "random_capture": 0.13103448275862067
+   },
+   {
+    "nominal_budget": 0.14,
+    "reviewed": 205,
+    "expected_found": 11.0,
+    "actual_budget": 0.1413793103448276,
+    "capture": 0.21568627450980393,
+    "precision": 0.05365853658536585,
+    "random_capture": 0.1413793103448276
+   },
+   {
+    "nominal_budget": 0.15,
+    "reviewed": 220,
+    "expected_found": 12.0,
+    "actual_budget": 0.15172413793103448,
+    "capture": 0.23529411764705882,
+    "precision": 0.05454545454545454,
+    "random_capture": 0.15172413793103445
+   },
+   {
+    "nominal_budget": 0.16,
+    "reviewed": 235,
+    "expected_found": 12.0,
+    "actual_budget": 0.16206896551724137,
+    "capture": 0.23529411764705882,
+    "precision": 0.05106382978723404,
+    "random_capture": 0.16206896551724137
+   },
+   {
+    "nominal_budget": 0.17,
+    "reviewed": 250,
+    "expected_found": 14.0,
+    "actual_budget": 0.1724137931034483,
+    "capture": 0.27450980392156865,
+    "precision": 0.056,
+    "random_capture": 0.1724137931034483
+   },
+   {
+    "nominal_budget": 0.18,
+    "reviewed": 265,
+    "expected_found": 14.0,
+    "actual_budget": 0.18275862068965518,
+    "capture": 0.27450980392156865,
+    "precision": 0.052830188679245285,
+    "random_capture": 0.1827586206896552
+   },
+   {
+    "nominal_budget": 0.19,
+    "reviewed": 280,
+    "expected_found": 17.0,
+    "actual_budget": 0.19310344827586207,
+    "capture": 0.3333333333333333,
+    "precision": 0.060714285714285714,
+    "random_capture": 0.19310344827586207
+   },
+   {
+    "nominal_budget": 0.2,
+    "reviewed": 290,
+    "expected_found": 18.0,
+    "actual_budget": 0.2,
+    "capture": 0.35294117647058826,
+    "precision": 0.06206896551724138,
+    "random_capture": 0.19999999999999998
+   },
+   {
+    "nominal_budget": 0.21,
+    "reviewed": 305,
+    "expected_found": 18.0,
+    "actual_budget": 0.2103448275862069,
+    "capture": 0.35294117647058826,
+    "precision": 0.05901639344262295,
+    "random_capture": 0.21034482758620687
+   },
+   {
+    "nominal_budget": 0.22,
+    "reviewed": 320,
+    "expected_found": 19.0,
+    "actual_budget": 0.2206896551724138,
+    "capture": 0.37254901960784315,
+    "precision": 0.059375,
+    "random_capture": 0.2206896551724138
+   },
+   {
+    "nominal_budget": 0.23,
+    "reviewed": 335,
+    "expected_found": 20.0,
+    "actual_budget": 0.23103448275862068,
+    "capture": 0.39215686274509803,
+    "precision": 0.05970149253731343,
+    "random_capture": 0.23103448275862065
+   },
+   {
+    "nominal_budget": 0.24,
+    "reviewed": 350,
+    "expected_found": 20.0,
+    "actual_budget": 0.2413793103448276,
+    "capture": 0.39215686274509803,
+    "precision": 0.05714285714285714,
+    "random_capture": 0.24137931034482757
+   },
+   {
+    "nominal_budget": 0.25,
+    "reviewed": 365,
+    "expected_found": 20.0,
+    "actual_budget": 0.2517241379310345,
+    "capture": 0.39215686274509803,
+    "precision": 0.0547945205479452,
+    "random_capture": 0.2517241379310345
+   },
+   {
+    "nominal_budget": 0.26,
+    "reviewed": 380,
+    "expected_found": 20.0,
+    "actual_budget": 0.2620689655172414,
+    "capture": 0.39215686274509803,
+    "precision": 0.05263157894736842,
+    "random_capture": 0.26206896551724135
+   },
+   {
+    "nominal_budget": 0.27,
+    "reviewed": 395,
+    "expected_found": 21.0,
+    "actual_budget": 0.27241379310344827,
+    "capture": 0.4117647058823529,
+    "precision": 0.053164556962025315,
+    "random_capture": 0.27241379310344827
+   },
+   {
+    "nominal_budget": 0.28,
+    "reviewed": 410,
+    "expected_found": 21.0,
+    "actual_budget": 0.2827586206896552,
+    "capture": 0.4117647058823529,
+    "precision": 0.05121951219512195,
+    "random_capture": 0.2827586206896552
+   },
+   {
+    "nominal_budget": 0.29,
+    "reviewed": 425,
+    "expected_found": 21.0,
+    "actual_budget": 0.29310344827586204,
+    "capture": 0.4117647058823529,
+    "precision": 0.04941176470588235,
+    "random_capture": 0.293103448275862
+   },
+   {
+    "nominal_budget": 0.3,
+    "reviewed": 435,
+    "expected_found": 21.0,
+    "actual_budget": 0.3,
+    "capture": 0.4117647058823529,
+    "precision": 0.04827586206896552,
+    "random_capture": 0.3
+   },
+   {
+    "nominal_budget": 0.31,
+    "reviewed": 450,
+    "expected_found": 21.0,
+    "actual_budget": 0.3103448275862069,
+    "capture": 0.4117647058823529,
+    "precision": 0.04666666666666667,
+    "random_capture": 0.3103448275862069
+   },
+   {
+    "nominal_budget": 0.32,
+    "reviewed": 465,
+    "expected_found": 22.0,
+    "actual_budget": 0.32068965517241377,
+    "capture": 0.43137254901960786,
+    "precision": 0.047311827956989246,
+    "random_capture": 0.32068965517241377
+   },
+   {
+    "nominal_budget": 0.33,
+    "reviewed": 480,
+    "expected_found": 24.0,
+    "actual_budget": 0.3310344827586207,
+    "capture": 0.47058823529411764,
+    "precision": 0.05,
+    "random_capture": 0.33103448275862063
+   },
+   {
+    "nominal_budget": 0.34,
+    "reviewed": 495,
+    "expected_found": 24.0,
+    "actual_budget": 0.3413793103448276,
+    "capture": 0.47058823529411764,
+    "precision": 0.048484848484848485,
+    "random_capture": 0.3413793103448276
+   },
+   {
+    "nominal_budget": 0.35,
+    "reviewed": 510,
+    "expected_found": 24.0,
+    "actual_budget": 0.35172413793103446,
+    "capture": 0.47058823529411764,
+    "precision": 0.047058823529411764,
+    "random_capture": 0.3517241379310344
+   },
+   {
+    "nominal_budget": 0.36,
+    "reviewed": 525,
+    "expected_found": 25.0,
+    "actual_budget": 0.3620689655172414,
+    "capture": 0.49019607843137253,
+    "precision": 0.047619047619047616,
+    "random_capture": 0.3620689655172414
+   },
+   {
+    "nominal_budget": 0.37,
+    "reviewed": 540,
+    "expected_found": 27.0,
+    "actual_budget": 0.3724137931034483,
+    "capture": 0.5294117647058824,
+    "precision": 0.05,
+    "random_capture": 0.37241379310344824
+   },
+   {
+    "nominal_budget": 0.38,
+    "reviewed": 555,
+    "expected_found": 27.0,
+    "actual_budget": 0.38275862068965516,
+    "capture": 0.5294117647058824,
+    "precision": 0.04864864864864865,
+    "random_capture": 0.3827586206896551
+   },
+   {
+    "nominal_budget": 0.39,
+    "reviewed": 570,
+    "expected_found": 27.0,
+    "actual_budget": 0.3931034482758621,
+    "capture": 0.5294117647058824,
+    "precision": 0.04736842105263158,
+    "random_capture": 0.39310344827586213
+   },
+   {
+    "nominal_budget": 0.4,
+    "reviewed": 580,
+    "expected_found": 27.0,
+    "actual_budget": 0.4,
+    "capture": 0.5294117647058824,
+    "precision": 0.04655172413793104,
+    "random_capture": 0.39999999999999997
+   },
+   {
+    "nominal_budget": 0.41,
+    "reviewed": 595,
+    "expected_found": 28.0,
+    "actual_budget": 0.4103448275862069,
+    "capture": 0.5490196078431373,
+    "precision": 0.047058823529411764,
+    "random_capture": 0.41034482758620683
+   },
+   {
+    "nominal_budget": 0.42,
+    "reviewed": 610,
+    "expected_found": 28.0,
+    "actual_budget": 0.4206896551724138,
+    "capture": 0.5490196078431373,
+    "precision": 0.04590163934426229,
+    "random_capture": 0.42068965517241375
+   },
+   {
+    "nominal_budget": 0.43,
+    "reviewed": 625,
+    "expected_found": 28.0,
+    "actual_budget": 0.43103448275862066,
+    "capture": 0.5490196078431373,
+    "precision": 0.0448,
+    "random_capture": 0.4310344827586206
+   },
+   {
+    "nominal_budget": 0.44,
+    "reviewed": 640,
+    "expected_found": 29.0,
+    "actual_budget": 0.4413793103448276,
+    "capture": 0.5686274509803921,
+    "precision": 0.0453125,
+    "random_capture": 0.4413793103448276
+   },
+   {
+    "nominal_budget": 0.45,
+    "reviewed": 655,
+    "expected_found": 30.0,
+    "actual_budget": 0.4517241379310345,
+    "capture": 0.5882352941176471,
+    "precision": 0.04580152671755725,
+    "random_capture": 0.4517241379310345
+   },
+   {
+    "nominal_budget": 0.46,
+    "reviewed": 670,
+    "expected_found": 30.0,
+    "actual_budget": 0.46206896551724136,
+    "capture": 0.5882352941176471,
+    "precision": 0.04477611940298507,
+    "random_capture": 0.4620689655172413
+   },
+   {
+    "nominal_budget": 0.47,
+    "reviewed": 685,
+    "expected_found": 30.0,
+    "actual_budget": 0.4724137931034483,
+    "capture": 0.5882352941176471,
+    "precision": 0.043795620437956206,
+    "random_capture": 0.4724137931034483
+   },
+   {
+    "nominal_budget": 0.48,
+    "reviewed": 700,
+    "expected_found": 31.0,
+    "actual_budget": 0.4827586206896552,
+    "capture": 0.6078431372549019,
+    "precision": 0.04428571428571428,
+    "random_capture": 0.48275862068965514
+   },
+   {
+    "nominal_budget": 0.49,
+    "reviewed": 715,
+    "expected_found": 32.0,
+    "actual_budget": 0.49310344827586206,
+    "capture": 0.6274509803921569,
+    "precision": 0.044755244755244755,
+    "random_capture": 0.49310344827586206
+   },
+   {
+    "nominal_budget": 0.5,
+    "reviewed": 725,
+    "expected_found": 33.0,
+    "actual_budget": 0.5,
+    "capture": 0.6470588235294118,
+    "precision": 0.04551724137931035,
+    "random_capture": 0.5
+   },
+   {
+    "nominal_budget": 0.51,
+    "reviewed": 740,
+    "expected_found": 33.0,
+    "actual_budget": 0.5103448275862069,
+    "capture": 0.6470588235294118,
+    "precision": 0.0445945945945946,
+    "random_capture": 0.5103448275862069
+   },
+   {
+    "nominal_budget": 0.52,
+    "reviewed": 755,
+    "expected_found": 34.0,
+    "actual_budget": 0.5206896551724138,
+    "capture": 0.6666666666666666,
+    "precision": 0.045033112582781455,
+    "random_capture": 0.520689655172414
+   },
+   {
+    "nominal_budget": 0.53,
+    "reviewed": 770,
+    "expected_found": 34.0,
+    "actual_budget": 0.5310344827586206,
+    "capture": 0.6666666666666666,
+    "precision": 0.04415584415584416,
+    "random_capture": 0.5310344827586206
+   },
+   {
+    "nominal_budget": 0.54,
+    "reviewed": 785,
+    "expected_found": 35.0,
+    "actual_budget": 0.5413793103448276,
+    "capture": 0.6862745098039216,
+    "precision": 0.044585987261146494,
+    "random_capture": 0.5413793103448276
+   },
+   {
+    "nominal_budget": 0.55,
+    "reviewed": 800,
+    "expected_found": 35.0,
+    "actual_budget": 0.5517241379310345,
+    "capture": 0.6862745098039216,
+    "precision": 0.04375,
+    "random_capture": 0.5517241379310346
+   },
+   {
+    "nominal_budget": 0.56,
+    "reviewed": 815,
+    "expected_found": 35.0,
+    "actual_budget": 0.5620689655172414,
+    "capture": 0.6862745098039216,
+    "precision": 0.04294478527607362,
+    "random_capture": 0.5620689655172414
+   },
+   {
+    "nominal_budget": 0.57,
+    "reviewed": 830,
+    "expected_found": 35.0,
+    "actual_budget": 0.5724137931034483,
+    "capture": 0.6862745098039216,
+    "precision": 0.04216867469879518,
+    "random_capture": 0.5724137931034482
+   },
+   {
+    "nominal_budget": 0.58,
+    "reviewed": 845,
+    "expected_found": 36.0,
+    "actual_budget": 0.5827586206896552,
+    "capture": 0.7058823529411765,
+    "precision": 0.04260355029585799,
+    "random_capture": 0.5827586206896552
+   },
+   {
+    "nominal_budget": 0.59,
+    "reviewed": 860,
+    "expected_found": 36.0,
+    "actual_budget": 0.593103448275862,
+    "capture": 0.7058823529411765,
+    "precision": 0.04186046511627907,
+    "random_capture": 0.593103448275862
+   },
+   {
+    "nominal_budget": 0.6,
+    "reviewed": 870,
+    "expected_found": 38.0,
+    "actual_budget": 0.6,
+    "capture": 0.7450980392156863,
+    "precision": 0.04367816091954023,
+    "random_capture": 0.6
+   },
+   {
+    "nominal_budget": 0.61,
+    "reviewed": 885,
+    "expected_found": 39.0,
+    "actual_budget": 0.6103448275862069,
+    "capture": 0.7647058823529411,
+    "precision": 0.04406779661016949,
+    "random_capture": 0.6103448275862069
+   },
+   {
+    "nominal_budget": 0.62,
+    "reviewed": 900,
+    "expected_found": 39.0,
+    "actual_budget": 0.6206896551724138,
+    "capture": 0.7647058823529411,
+    "precision": 0.043333333333333335,
+    "random_capture": 0.6206896551724138
+   },
+   {
+    "nominal_budget": 0.63,
+    "reviewed": 915,
+    "expected_found": 39.0,
+    "actual_budget": 0.6310344827586207,
+    "capture": 0.7647058823529411,
+    "precision": 0.04262295081967213,
+    "random_capture": 0.6310344827586206
+   },
+   {
+    "nominal_budget": 0.64,
+    "reviewed": 930,
+    "expected_found": 39.0,
+    "actual_budget": 0.6413793103448275,
+    "capture": 0.7647058823529411,
+    "precision": 0.041935483870967745,
+    "random_capture": 0.6413793103448275
+   },
+   {
+    "nominal_budget": 0.65,
+    "reviewed": 945,
+    "expected_found": 39.0,
+    "actual_budget": 0.6517241379310345,
+    "capture": 0.7647058823529411,
+    "precision": 0.04126984126984127,
+    "random_capture": 0.6517241379310345
+   },
+   {
+    "nominal_budget": 0.66,
+    "reviewed": 960,
+    "expected_found": 39.0,
+    "actual_budget": 0.6620689655172414,
+    "capture": 0.7647058823529411,
+    "precision": 0.040625,
+    "random_capture": 0.6620689655172413
+   },
+   {
+    "nominal_budget": 0.67,
+    "reviewed": 975,
+    "expected_found": 42.0,
+    "actual_budget": 0.6724137931034483,
+    "capture": 0.8235294117647058,
+    "precision": 0.043076923076923075,
+    "random_capture": 0.6724137931034482
+   },
+   {
+    "nominal_budget": 0.68,
+    "reviewed": 990,
+    "expected_found": 42.0,
+    "actual_budget": 0.6827586206896552,
+    "capture": 0.8235294117647058,
+    "precision": 0.04242424242424243,
+    "random_capture": 0.6827586206896552
+   },
+   {
+    "nominal_budget": 0.69,
+    "reviewed": 1005,
+    "expected_found": 42.0,
+    "actual_budget": 0.6931034482758621,
+    "capture": 0.8235294117647058,
+    "precision": 0.041791044776119404,
+    "random_capture": 0.6931034482758622
+   },
+   {
+    "nominal_budget": 0.7,
+    "reviewed": 1015,
+    "expected_found": 42.0,
+    "actual_budget": 0.7,
+    "capture": 0.8235294117647058,
+    "precision": 0.041379310344827586,
+    "random_capture": 0.7000000000000001
+   },
+   {
+    "nominal_budget": 0.71,
+    "reviewed": 1030,
+    "expected_found": 42.0,
+    "actual_budget": 0.7103448275862069,
+    "capture": 0.8235294117647058,
+    "precision": 0.040776699029126215,
+    "random_capture": 0.7103448275862068
+   },
+   {
+    "nominal_budget": 0.72,
+    "reviewed": 1045,
+    "expected_found": 43.0,
+    "actual_budget": 0.7206896551724138,
+    "capture": 0.8431372549019608,
+    "precision": 0.04114832535885168,
+    "random_capture": 0.7206896551724138
+   },
+   {
+    "nominal_budget": 0.73,
+    "reviewed": 1060,
+    "expected_found": 43.0,
+    "actual_budget": 0.7310344827586207,
+    "capture": 0.8431372549019608,
+    "precision": 0.040566037735849055,
+    "random_capture": 0.7310344827586208
+   },
+   {
+    "nominal_budget": 0.74,
+    "reviewed": 1075,
+    "expected_found": 43.0,
+    "actual_budget": 0.7413793103448276,
+    "capture": 0.8431372549019608,
+    "precision": 0.04,
+    "random_capture": 0.7413793103448276
+   },
+   {
+    "nominal_budget": 0.75,
+    "reviewed": 1090,
+    "expected_found": 44.0,
+    "actual_budget": 0.7517241379310344,
+    "capture": 0.8627450980392157,
+    "precision": 0.04036697247706422,
+    "random_capture": 0.7517241379310344
+   },
+   {
+    "nominal_budget": 0.76,
+    "reviewed": 1105,
+    "expected_found": 45.0,
+    "actual_budget": 0.7620689655172413,
+    "capture": 0.8823529411764706,
+    "precision": 0.04072398190045249,
+    "random_capture": 0.7620689655172415
+   },
+   {
+    "nominal_budget": 0.77,
+    "reviewed": 1120,
+    "expected_found": 45.0,
+    "actual_budget": 0.7724137931034483,
+    "capture": 0.8823529411764706,
+    "precision": 0.04017857142857143,
+    "random_capture": 0.7724137931034483
+   },
+   {
+    "nominal_budget": 0.78,
+    "reviewed": 1135,
+    "expected_found": 45.0,
+    "actual_budget": 0.7827586206896552,
+    "capture": 0.8823529411764706,
+    "precision": 0.039647577092511016,
+    "random_capture": 0.7827586206896552
+   },
+   {
+    "nominal_budget": 0.79,
+    "reviewed": 1150,
+    "expected_found": 45.0,
+    "actual_budget": 0.7931034482758621,
+    "capture": 0.8823529411764706,
+    "precision": 0.0391304347826087,
+    "random_capture": 0.7931034482758621
+   },
+   {
+    "nominal_budget": 0.8,
+    "reviewed": 1160,
+    "expected_found": 45.0,
+    "actual_budget": 0.8,
+    "capture": 0.8823529411764706,
+    "precision": 0.03879310344827586,
+    "random_capture": 0.7999999999999999
+   },
+   {
+    "nominal_budget": 0.81,
+    "reviewed": 1175,
+    "expected_found": 45.0,
+    "actual_budget": 0.8103448275862069,
+    "capture": 0.8823529411764706,
+    "precision": 0.03829787234042553,
+    "random_capture": 0.8103448275862067
+   },
+   {
+    "nominal_budget": 0.82,
+    "reviewed": 1190,
+    "expected_found": 45.0,
+    "actual_budget": 0.8206896551724138,
+    "capture": 0.8823529411764706,
+    "precision": 0.037815126050420166,
+    "random_capture": 0.8206896551724137
+   },
+   {
+    "nominal_budget": 0.83,
+    "reviewed": 1205,
+    "expected_found": 45.0,
+    "actual_budget": 0.8310344827586207,
+    "capture": 0.8823529411764706,
+    "precision": 0.03734439834024896,
+    "random_capture": 0.8310344827586206
+   },
+   {
+    "nominal_budget": 0.84,
+    "reviewed": 1220,
+    "expected_found": 47.0,
+    "actual_budget": 0.8413793103448276,
+    "capture": 0.9215686274509803,
+    "precision": 0.038524590163934426,
+    "random_capture": 0.8413793103448275
+   },
+   {
+    "nominal_budget": 0.85,
+    "reviewed": 1235,
+    "expected_found": 47.0,
+    "actual_budget": 0.8517241379310345,
+    "capture": 0.9215686274509803,
+    "precision": 0.03805668016194332,
+    "random_capture": 0.8517241379310345
+   },
+   {
+    "nominal_budget": 0.86,
+    "reviewed": 1250,
+    "expected_found": 48.0,
+    "actual_budget": 0.8620689655172413,
+    "capture": 0.9411764705882353,
+    "precision": 0.0384,
+    "random_capture": 0.8620689655172412
+   },
+   {
+    "nominal_budget": 0.87,
+    "reviewed": 1265,
+    "expected_found": 49.0,
+    "actual_budget": 0.8724137931034482,
+    "capture": 0.9607843137254902,
+    "precision": 0.03873517786561265,
+    "random_capture": 0.8724137931034482
+   },
+   {
+    "nominal_budget": 0.88,
+    "reviewed": 1280,
+    "expected_found": 50.0,
+    "actual_budget": 0.8827586206896552,
+    "capture": 0.9803921568627451,
+    "precision": 0.0390625,
+    "random_capture": 0.8827586206896552
+   },
+   {
+    "nominal_budget": 0.89,
+    "reviewed": 1295,
+    "expected_found": 50.0,
+    "actual_budget": 0.8931034482758621,
+    "capture": 0.9803921568627451,
+    "precision": 0.03861003861003861,
+    "random_capture": 0.893103448275862
+   },
+   {
+    "nominal_budget": 0.9,
+    "reviewed": 1305,
+    "expected_found": 50.0,
+    "actual_budget": 0.9,
+    "capture": 0.9803921568627451,
+    "precision": 0.038314176245210725,
+    "random_capture": 0.9
+   },
+   {
+    "nominal_budget": 0.91,
+    "reviewed": 1320,
+    "expected_found": 50.0,
+    "actual_budget": 0.9103448275862069,
+    "capture": 0.9803921568627451,
+    "precision": 0.03787878787878788,
+    "random_capture": 0.9103448275862069
+   },
+   {
+    "nominal_budget": 0.92,
+    "reviewed": 1335,
+    "expected_found": 50.0,
+    "actual_budget": 0.9206896551724137,
+    "capture": 0.9803921568627451,
+    "precision": 0.03745318352059925,
+    "random_capture": 0.9206896551724139
+   },
+   {
+    "nominal_budget": 0.93,
+    "reviewed": 1350,
+    "expected_found": 50.0,
+    "actual_budget": 0.9310344827586207,
+    "capture": 0.9803921568627451,
+    "precision": 0.037037037037037035,
+    "random_capture": 0.9310344827586207
+   },
+   {
+    "nominal_budget": 0.94,
+    "reviewed": 1365,
+    "expected_found": 50.0,
+    "actual_budget": 0.9413793103448276,
+    "capture": 0.9803921568627451,
+    "precision": 0.03663003663003663,
+    "random_capture": 0.9413793103448276
+   },
+   {
+    "nominal_budget": 0.95,
+    "reviewed": 1380,
+    "expected_found": 51.0,
+    "actual_budget": 0.9517241379310345,
+    "capture": 1.0,
+    "precision": 0.03695652173913044,
+    "random_capture": 0.9517241379310346
+   },
+   {
+    "nominal_budget": 0.96,
+    "reviewed": 1395,
+    "expected_found": 51.0,
+    "actual_budget": 0.9620689655172414,
+    "capture": 1.0,
+    "precision": 0.03655913978494624,
+    "random_capture": 0.9620689655172415
+   },
+   {
+    "nominal_budget": 0.97,
+    "reviewed": 1410,
+    "expected_found": 51.0,
+    "actual_budget": 0.9724137931034482,
+    "capture": 1.0,
+    "precision": 0.036170212765957444,
+    "random_capture": 0.9724137931034482
+   },
+   {
+    "nominal_budget": 0.98,
+    "reviewed": 1425,
+    "expected_found": 51.0,
+    "actual_budget": 0.9827586206896551,
+    "capture": 1.0,
+    "precision": 0.035789473684210524,
+    "random_capture": 0.9827586206896552
+   },
+   {
+    "nominal_budget": 0.99,
+    "reviewed": 1440,
+    "expected_found": 51.0,
+    "actual_budget": 0.993103448275862,
+    "capture": 1.0,
+    "precision": 0.035416666666666666,
+    "random_capture": 0.993103448275862
+   },
+   {
+    "nominal_budget": 1.0,
+    "reviewed": 1450,
+    "expected_found": 51.0,
+    "actual_budget": 1.0,
+    "capture": 1.0,
+    "precision": 0.03517241379310345,
+    "random_capture": 1.0
+   }
+  ],
+  "CatBoost hybrid": [
+   {
+    "nominal_budget": 0.01,
+    "reviewed": 15,
+    "expected_found": 0.0,
+    "actual_budget": 0.010344827586206896,
+    "capture": 0.0,
+    "precision": 0.0,
+    "random_capture": 0.010344827586206895
+   },
+   {
+    "nominal_budget": 0.02,
+    "reviewed": 30,
+    "expected_found": 1.0,
+    "actual_budget": 0.020689655172413793,
+    "capture": 0.0196078431372549,
+    "precision": 0.03333333333333333,
+    "random_capture": 0.02068965517241379
+   },
+   {
+    "nominal_budget": 0.03,
+    "reviewed": 45,
+    "expected_found": 2.0,
+    "actual_budget": 0.03103448275862069,
+    "capture": 0.0392156862745098,
+    "precision": 0.044444444444444446,
+    "random_capture": 0.03103448275862069
+   },
+   {
+    "nominal_budget": 0.04,
+    "reviewed": 60,
+    "expected_found": 2.0,
+    "actual_budget": 0.041379310344827586,
+    "capture": 0.0392156862745098,
+    "precision": 0.03333333333333333,
+    "random_capture": 0.04137931034482758
+   },
+   {
+    "nominal_budget": 0.05,
+    "reviewed": 75,
+    "expected_found": 3.0,
+    "actual_budget": 0.05172413793103448,
+    "capture": 0.058823529411764705,
+    "precision": 0.04,
+    "random_capture": 0.051724137931034496
+   },
+   {
+    "nominal_budget": 0.06,
+    "reviewed": 90,
+    "expected_found": 4.0,
+    "actual_budget": 0.06206896551724138,
+    "capture": 0.0784313725490196,
+    "precision": 0.044444444444444446,
+    "random_capture": 0.06206896551724138
+   },
+   {
+    "nominal_budget": 0.07,
+    "reviewed": 105,
+    "expected_found": 4.0,
+    "actual_budget": 0.07241379310344828,
+    "capture": 0.0784313725490196,
+    "precision": 0.0380952380952381,
+    "random_capture": 0.07241379310344828
+   },
+   {
+    "nominal_budget": 0.08,
+    "reviewed": 120,
+    "expected_found": 5.0,
+    "actual_budget": 0.08275862068965517,
+    "capture": 0.09803921568627451,
+    "precision": 0.041666666666666664,
+    "random_capture": 0.08275862068965516
+   },
+   {
+    "nominal_budget": 0.09,
+    "reviewed": 135,
+    "expected_found": 5.0,
+    "actual_budget": 0.09310344827586207,
+    "capture": 0.09803921568627451,
+    "precision": 0.037037037037037035,
+    "random_capture": 0.09310344827586206
+   },
+   {
+    "nominal_budget": 0.1,
+    "reviewed": 145,
+    "expected_found": 5.0,
+    "actual_budget": 0.1,
+    "capture": 0.09803921568627451,
+    "precision": 0.034482758620689655,
+    "random_capture": 0.09999999999999999
+   },
+   {
+    "nominal_budget": 0.11,
+    "reviewed": 160,
+    "expected_found": 6.0,
+    "actual_budget": 0.1103448275862069,
+    "capture": 0.11764705882352941,
+    "precision": 0.0375,
+    "random_capture": 0.1103448275862069
+   },
+   {
+    "nominal_budget": 0.12,
+    "reviewed": 175,
+    "expected_found": 10.0,
+    "actual_budget": 0.1206896551724138,
+    "capture": 0.19607843137254902,
+    "precision": 0.05714285714285714,
+    "random_capture": 0.12068965517241378
+   },
+   {
+    "nominal_budget": 0.13,
+    "reviewed": 190,
+    "expected_found": 10.0,
+    "actual_budget": 0.1310344827586207,
+    "capture": 0.19607843137254902,
+    "precision": 0.05263157894736842,
+    "random_capture": 0.13103448275862067
+   },
+   {
+    "nominal_budget": 0.14,
+    "reviewed": 205,
+    "expected_found": 10.0,
+    "actual_budget": 0.1413793103448276,
+    "capture": 0.19607843137254902,
+    "precision": 0.04878048780487805,
+    "random_capture": 0.1413793103448276
+   },
+   {
+    "nominal_budget": 0.15,
+    "reviewed": 220,
+    "expected_found": 11.0,
+    "actual_budget": 0.15172413793103448,
+    "capture": 0.21568627450980393,
+    "precision": 0.05,
+    "random_capture": 0.15172413793103445
+   },
+   {
+    "nominal_budget": 0.16,
+    "reviewed": 235,
+    "expected_found": 11.0,
+    "actual_budget": 0.16206896551724137,
+    "capture": 0.21568627450980393,
+    "precision": 0.04680851063829787,
+    "random_capture": 0.16206896551724137
+   },
+   {
+    "nominal_budget": 0.17,
+    "reviewed": 250,
+    "expected_found": 11.0,
+    "actual_budget": 0.1724137931034483,
+    "capture": 0.21568627450980393,
+    "precision": 0.044,
+    "random_capture": 0.1724137931034483
+   },
+   {
+    "nominal_budget": 0.18,
+    "reviewed": 265,
+    "expected_found": 13.0,
+    "actual_budget": 0.18275862068965518,
+    "capture": 0.2549019607843137,
+    "precision": 0.04905660377358491,
+    "random_capture": 0.1827586206896552
+   },
+   {
+    "nominal_budget": 0.19,
+    "reviewed": 280,
+    "expected_found": 14.0,
+    "actual_budget": 0.19310344827586207,
+    "capture": 0.27450980392156865,
+    "precision": 0.05,
+    "random_capture": 0.19310344827586207
+   },
+   {
+    "nominal_budget": 0.2,
+    "reviewed": 290,
+    "expected_found": 14.0,
+    "actual_budget": 0.2,
+    "capture": 0.27450980392156865,
+    "precision": 0.04827586206896552,
+    "random_capture": 0.19999999999999998
+   },
+   {
+    "nominal_budget": 0.21,
+    "reviewed": 305,
+    "expected_found": 14.0,
+    "actual_budget": 0.2103448275862069,
+    "capture": 0.27450980392156865,
+    "precision": 0.04590163934426229,
+    "random_capture": 0.21034482758620687
+   },
+   {
+    "nominal_budget": 0.22,
+    "reviewed": 320,
+    "expected_found": 15.0,
+    "actual_budget": 0.2206896551724138,
+    "capture": 0.29411764705882354,
+    "precision": 0.046875,
+    "random_capture": 0.2206896551724138
+   },
+   {
+    "nominal_budget": 0.23,
+    "reviewed": 335,
+    "expected_found": 15.0,
+    "actual_budget": 0.23103448275862068,
+    "capture": 0.29411764705882354,
+    "precision": 0.04477611940298507,
+    "random_capture": 0.23103448275862065
+   },
+   {
+    "nominal_budget": 0.24,
+    "reviewed": 350,
+    "expected_found": 15.0,
+    "actual_budget": 0.2413793103448276,
+    "capture": 0.29411764705882354,
+    "precision": 0.04285714285714286,
+    "random_capture": 0.24137931034482757
+   },
+   {
+    "nominal_budget": 0.25,
+    "reviewed": 365,
+    "expected_found": 15.0,
+    "actual_budget": 0.2517241379310345,
+    "capture": 0.29411764705882354,
+    "precision": 0.0410958904109589,
+    "random_capture": 0.2517241379310345
+   },
+   {
+    "nominal_budget": 0.26,
+    "reviewed": 380,
+    "expected_found": 15.0,
+    "actual_budget": 0.2620689655172414,
+    "capture": 0.29411764705882354,
+    "precision": 0.039473684210526314,
+    "random_capture": 0.26206896551724135
+   },
+   {
+    "nominal_budget": 0.27,
+    "reviewed": 395,
+    "expected_found": 15.0,
+    "actual_budget": 0.27241379310344827,
+    "capture": 0.29411764705882354,
+    "precision": 0.0379746835443038,
+    "random_capture": 0.27241379310344827
+   },
+   {
+    "nominal_budget": 0.28,
+    "reviewed": 410,
+    "expected_found": 16.0,
+    "actual_budget": 0.2827586206896552,
+    "capture": 0.3137254901960784,
+    "precision": 0.03902439024390244,
+    "random_capture": 0.2827586206896552
+   },
+   {
+    "nominal_budget": 0.29,
+    "reviewed": 425,
+    "expected_found": 16.0,
+    "actual_budget": 0.29310344827586204,
+    "capture": 0.3137254901960784,
+    "precision": 0.03764705882352941,
+    "random_capture": 0.293103448275862
+   },
+   {
+    "nominal_budget": 0.3,
+    "reviewed": 435,
+    "expected_found": 16.0,
+    "actual_budget": 0.3,
+    "capture": 0.3137254901960784,
+    "precision": 0.0367816091954023,
+    "random_capture": 0.3
+   },
+   {
+    "nominal_budget": 0.31,
+    "reviewed": 450,
+    "expected_found": 16.0,
+    "actual_budget": 0.3103448275862069,
+    "capture": 0.3137254901960784,
+    "precision": 0.035555555555555556,
+    "random_capture": 0.3103448275862069
+   },
+   {
+    "nominal_budget": 0.32,
+    "reviewed": 465,
+    "expected_found": 17.0,
+    "actual_budget": 0.32068965517241377,
+    "capture": 0.3333333333333333,
+    "precision": 0.03655913978494624,
+    "random_capture": 0.32068965517241377
+   },
+   {
+    "nominal_budget": 0.33,
+    "reviewed": 480,
+    "expected_found": 17.0,
+    "actual_budget": 0.3310344827586207,
+    "capture": 0.3333333333333333,
+    "precision": 0.035416666666666666,
+    "random_capture": 0.33103448275862063
+   },
+   {
+    "nominal_budget": 0.34,
+    "reviewed": 495,
+    "expected_found": 17.0,
+    "actual_budget": 0.3413793103448276,
+    "capture": 0.3333333333333333,
+    "precision": 0.03434343434343434,
+    "random_capture": 0.3413793103448276
+   },
+   {
+    "nominal_budget": 0.35,
+    "reviewed": 510,
+    "expected_found": 17.0,
+    "actual_budget": 0.35172413793103446,
+    "capture": 0.3333333333333333,
+    "precision": 0.03333333333333333,
+    "random_capture": 0.3517241379310344
+   },
+   {
+    "nominal_budget": 0.36,
+    "reviewed": 525,
+    "expected_found": 18.0,
+    "actual_budget": 0.3620689655172414,
+    "capture": 0.35294117647058826,
+    "precision": 0.03428571428571429,
+    "random_capture": 0.3620689655172414
+   },
+   {
+    "nominal_budget": 0.37,
+    "reviewed": 540,
+    "expected_found": 18.0,
+    "actual_budget": 0.3724137931034483,
+    "capture": 0.35294117647058826,
+    "precision": 0.03333333333333333,
+    "random_capture": 0.37241379310344824
+   },
+   {
+    "nominal_budget": 0.38,
+    "reviewed": 555,
+    "expected_found": 18.0,
+    "actual_budget": 0.38275862068965516,
+    "capture": 0.35294117647058826,
+    "precision": 0.032432432432432434,
+    "random_capture": 0.3827586206896551
+   },
+   {
+    "nominal_budget": 0.39,
+    "reviewed": 570,
+    "expected_found": 18.0,
+    "actual_budget": 0.3931034482758621,
+    "capture": 0.35294117647058826,
+    "precision": 0.031578947368421054,
+    "random_capture": 0.39310344827586213
+   },
+   {
+    "nominal_budget": 0.4,
+    "reviewed": 580,
+    "expected_found": 18.0,
+    "actual_budget": 0.4,
+    "capture": 0.35294117647058826,
+    "precision": 0.03103448275862069,
+    "random_capture": 0.39999999999999997
+   },
+   {
+    "nominal_budget": 0.41,
+    "reviewed": 595,
+    "expected_found": 20.0,
+    "actual_budget": 0.4103448275862069,
+    "capture": 0.39215686274509803,
+    "precision": 0.03361344537815126,
+    "random_capture": 0.41034482758620683
+   },
+   {
+    "nominal_budget": 0.42,
+    "reviewed": 610,
+    "expected_found": 20.0,
+    "actual_budget": 0.4206896551724138,
+    "capture": 0.39215686274509803,
+    "precision": 0.03278688524590164,
+    "random_capture": 0.42068965517241375
+   },
+   {
+    "nominal_budget": 0.43,
+    "reviewed": 625,
+    "expected_found": 21.0,
+    "actual_budget": 0.43103448275862066,
+    "capture": 0.4117647058823529,
+    "precision": 0.0336,
+    "random_capture": 0.4310344827586206
+   },
+   {
+    "nominal_budget": 0.44,
+    "reviewed": 640,
+    "expected_found": 21.0,
+    "actual_budget": 0.4413793103448276,
+    "capture": 0.4117647058823529,
+    "precision": 0.0328125,
+    "random_capture": 0.4413793103448276
+   },
+   {
+    "nominal_budget": 0.45,
+    "reviewed": 655,
+    "expected_found": 21.0,
+    "actual_budget": 0.4517241379310345,
+    "capture": 0.4117647058823529,
+    "precision": 0.03206106870229008,
+    "random_capture": 0.4517241379310345
+   },
+   {
+    "nominal_budget": 0.46,
+    "reviewed": 670,
+    "expected_found": 21.0,
+    "actual_budget": 0.46206896551724136,
+    "capture": 0.4117647058823529,
+    "precision": 0.03134328358208955,
+    "random_capture": 0.4620689655172413
+   },
+   {
+    "nominal_budget": 0.47,
+    "reviewed": 685,
+    "expected_found": 21.0,
+    "actual_budget": 0.4724137931034483,
+    "capture": 0.4117647058823529,
+    "precision": 0.030656934306569343,
+    "random_capture": 0.4724137931034483
+   },
+   {
+    "nominal_budget": 0.48,
+    "reviewed": 700,
+    "expected_found": 21.0,
+    "actual_budget": 0.4827586206896552,
+    "capture": 0.4117647058823529,
+    "precision": 0.03,
+    "random_capture": 0.48275862068965514
+   },
+   {
+    "nominal_budget": 0.49,
+    "reviewed": 715,
+    "expected_found": 21.0,
+    "actual_budget": 0.49310344827586206,
+    "capture": 0.4117647058823529,
+    "precision": 0.02937062937062937,
+    "random_capture": 0.49310344827586206
+   },
+   {
+    "nominal_budget": 0.5,
+    "reviewed": 725,
+    "expected_found": 21.0,
+    "actual_budget": 0.5,
+    "capture": 0.4117647058823529,
+    "precision": 0.028965517241379312,
+    "random_capture": 0.5
+   },
+   {
+    "nominal_budget": 0.51,
+    "reviewed": 740,
+    "expected_found": 21.0,
+    "actual_budget": 0.5103448275862069,
+    "capture": 0.4117647058823529,
+    "precision": 0.02837837837837838,
+    "random_capture": 0.5103448275862069
+   },
+   {
+    "nominal_budget": 0.52,
+    "reviewed": 755,
+    "expected_found": 23.0,
+    "actual_budget": 0.5206896551724138,
+    "capture": 0.45098039215686275,
+    "precision": 0.030463576158940398,
+    "random_capture": 0.520689655172414
+   },
+   {
+    "nominal_budget": 0.53,
+    "reviewed": 770,
+    "expected_found": 23.0,
+    "actual_budget": 0.5310344827586206,
+    "capture": 0.45098039215686275,
+    "precision": 0.02987012987012987,
+    "random_capture": 0.5310344827586206
+   },
+   {
+    "nominal_budget": 0.54,
+    "reviewed": 785,
+    "expected_found": 24.0,
+    "actual_budget": 0.5413793103448276,
+    "capture": 0.47058823529411764,
+    "precision": 0.030573248407643312,
+    "random_capture": 0.5413793103448276
+   },
+   {
+    "nominal_budget": 0.55,
+    "reviewed": 800,
+    "expected_found": 25.0,
+    "actual_budget": 0.5517241379310345,
+    "capture": 0.49019607843137253,
+    "precision": 0.03125,
+    "random_capture": 0.5517241379310346
+   },
+   {
+    "nominal_budget": 0.56,
+    "reviewed": 815,
+    "expected_found": 25.0,
+    "actual_budget": 0.5620689655172414,
+    "capture": 0.49019607843137253,
+    "precision": 0.03067484662576687,
+    "random_capture": 0.5620689655172414
+   },
+   {
+    "nominal_budget": 0.57,
+    "reviewed": 830,
+    "expected_found": 28.0,
+    "actual_budget": 0.5724137931034483,
+    "capture": 0.5490196078431373,
+    "precision": 0.033734939759036145,
+    "random_capture": 0.5724137931034482
+   },
+   {
+    "nominal_budget": 0.58,
+    "reviewed": 845,
+    "expected_found": 30.0,
+    "actual_budget": 0.5827586206896552,
+    "capture": 0.5882352941176471,
+    "precision": 0.03550295857988166,
+    "random_capture": 0.5827586206896552
+   },
+   {
+    "nominal_budget": 0.59,
+    "reviewed": 860,
+    "expected_found": 31.0,
+    "actual_budget": 0.593103448275862,
+    "capture": 0.6078431372549019,
+    "precision": 0.03604651162790698,
+    "random_capture": 0.593103448275862
+   },
+   {
+    "nominal_budget": 0.6,
+    "reviewed": 870,
+    "expected_found": 31.0,
+    "actual_budget": 0.6,
+    "capture": 0.6078431372549019,
+    "precision": 0.035632183908045977,
+    "random_capture": 0.6
+   },
+   {
+    "nominal_budget": 0.61,
+    "reviewed": 885,
+    "expected_found": 31.0,
+    "actual_budget": 0.6103448275862069,
+    "capture": 0.6078431372549019,
+    "precision": 0.03502824858757062,
+    "random_capture": 0.6103448275862069
+   },
+   {
+    "nominal_budget": 0.62,
+    "reviewed": 900,
+    "expected_found": 34.0,
+    "actual_budget": 0.6206896551724138,
+    "capture": 0.6666666666666666,
+    "precision": 0.03777777777777778,
+    "random_capture": 0.6206896551724138
+   },
+   {
+    "nominal_budget": 0.63,
+    "reviewed": 915,
+    "expected_found": 34.0,
+    "actual_budget": 0.6310344827586207,
+    "capture": 0.6666666666666666,
+    "precision": 0.03715846994535519,
+    "random_capture": 0.6310344827586206
+   },
+   {
+    "nominal_budget": 0.64,
+    "reviewed": 930,
+    "expected_found": 34.0,
+    "actual_budget": 0.6413793103448275,
+    "capture": 0.6666666666666666,
+    "precision": 0.03655913978494624,
+    "random_capture": 0.6413793103448275
+   },
+   {
+    "nominal_budget": 0.65,
+    "reviewed": 945,
+    "expected_found": 34.0,
+    "actual_budget": 0.6517241379310345,
+    "capture": 0.6666666666666666,
+    "precision": 0.03597883597883598,
+    "random_capture": 0.6517241379310345
+   },
+   {
+    "nominal_budget": 0.66,
+    "reviewed": 960,
+    "expected_found": 36.0,
+    "actual_budget": 0.6620689655172414,
+    "capture": 0.7058823529411765,
+    "precision": 0.0375,
+    "random_capture": 0.6620689655172413
+   },
+   {
+    "nominal_budget": 0.67,
+    "reviewed": 975,
+    "expected_found": 36.0,
+    "actual_budget": 0.6724137931034483,
+    "capture": 0.7058823529411765,
+    "precision": 0.036923076923076927,
+    "random_capture": 0.6724137931034482
+   },
+   {
+    "nominal_budget": 0.68,
+    "reviewed": 990,
+    "expected_found": 38.0,
+    "actual_budget": 0.6827586206896552,
+    "capture": 0.7450980392156863,
+    "precision": 0.03838383838383838,
+    "random_capture": 0.6827586206896552
+   },
+   {
+    "nominal_budget": 0.69,
+    "reviewed": 1005,
+    "expected_found": 38.0,
+    "actual_budget": 0.6931034482758621,
+    "capture": 0.7450980392156863,
+    "precision": 0.03781094527363184,
+    "random_capture": 0.6931034482758622
+   },
+   {
+    "nominal_budget": 0.7,
+    "reviewed": 1015,
+    "expected_found": 38.0,
+    "actual_budget": 0.7,
+    "capture": 0.7450980392156863,
+    "precision": 0.0374384236453202,
+    "random_capture": 0.7000000000000001
+   },
+   {
+    "nominal_budget": 0.71,
+    "reviewed": 1030,
+    "expected_found": 38.0,
+    "actual_budget": 0.7103448275862069,
+    "capture": 0.7450980392156863,
+    "precision": 0.036893203883495145,
+    "random_capture": 0.7103448275862068
+   },
+   {
+    "nominal_budget": 0.72,
+    "reviewed": 1045,
+    "expected_found": 39.0,
+    "actual_budget": 0.7206896551724138,
+    "capture": 0.7647058823529411,
+    "precision": 0.03732057416267943,
+    "random_capture": 0.7206896551724138
+   },
+   {
+    "nominal_budget": 0.73,
+    "reviewed": 1060,
+    "expected_found": 39.0,
+    "actual_budget": 0.7310344827586207,
+    "capture": 0.7647058823529411,
+    "precision": 0.03679245283018868,
+    "random_capture": 0.7310344827586208
+   },
+   {
+    "nominal_budget": 0.74,
+    "reviewed": 1075,
+    "expected_found": 40.0,
+    "actual_budget": 0.7413793103448276,
+    "capture": 0.7843137254901961,
+    "precision": 0.037209302325581395,
+    "random_capture": 0.7413793103448276
+   },
+   {
+    "nominal_budget": 0.75,
+    "reviewed": 1090,
+    "expected_found": 41.0,
+    "actual_budget": 0.7517241379310344,
+    "capture": 0.803921568627451,
+    "precision": 0.03761467889908257,
+    "random_capture": 0.7517241379310344
+   },
+   {
+    "nominal_budget": 0.76,
+    "reviewed": 1105,
+    "expected_found": 41.0,
+    "actual_budget": 0.7620689655172413,
+    "capture": 0.803921568627451,
+    "precision": 0.037104072398190045,
+    "random_capture": 0.7620689655172415
+   },
+   {
+    "nominal_budget": 0.77,
+    "reviewed": 1120,
+    "expected_found": 41.0,
+    "actual_budget": 0.7724137931034483,
+    "capture": 0.803921568627451,
+    "precision": 0.03660714285714286,
+    "random_capture": 0.7724137931034483
+   },
+   {
+    "nominal_budget": 0.78,
+    "reviewed": 1135,
+    "expected_found": 43.0,
+    "actual_budget": 0.7827586206896552,
+    "capture": 0.8431372549019608,
+    "precision": 0.03788546255506608,
+    "random_capture": 0.7827586206896552
+   },
+   {
+    "nominal_budget": 0.79,
+    "reviewed": 1150,
+    "expected_found": 43.0,
+    "actual_budget": 0.7931034482758621,
+    "capture": 0.8431372549019608,
+    "precision": 0.03739130434782609,
+    "random_capture": 0.7931034482758621
+   },
+   {
+    "nominal_budget": 0.8,
+    "reviewed": 1160,
+    "expected_found": 43.0,
+    "actual_budget": 0.8,
+    "capture": 0.8431372549019608,
+    "precision": 0.03706896551724138,
+    "random_capture": 0.7999999999999999
+   },
+   {
+    "nominal_budget": 0.81,
+    "reviewed": 1175,
+    "expected_found": 43.0,
+    "actual_budget": 0.8103448275862069,
+    "capture": 0.8431372549019608,
+    "precision": 0.03659574468085106,
+    "random_capture": 0.8103448275862067
+   },
+   {
+    "nominal_budget": 0.82,
+    "reviewed": 1190,
+    "expected_found": 43.0,
+    "actual_budget": 0.8206896551724138,
+    "capture": 0.8431372549019608,
+    "precision": 0.03613445378151261,
+    "random_capture": 0.8206896551724137
+   },
+   {
+    "nominal_budget": 0.83,
+    "reviewed": 1205,
+    "expected_found": 43.0,
+    "actual_budget": 0.8310344827586207,
+    "capture": 0.8431372549019608,
+    "precision": 0.03568464730290456,
+    "random_capture": 0.8310344827586206
+   },
+   {
+    "nominal_budget": 0.84,
+    "reviewed": 1220,
+    "expected_found": 44.0,
+    "actual_budget": 0.8413793103448276,
+    "capture": 0.8627450980392157,
+    "precision": 0.036065573770491806,
+    "random_capture": 0.8413793103448275
+   },
+   {
+    "nominal_budget": 0.85,
+    "reviewed": 1235,
+    "expected_found": 44.0,
+    "actual_budget": 0.8517241379310345,
+    "capture": 0.8627450980392157,
+    "precision": 0.03562753036437247,
+    "random_capture": 0.8517241379310345
+   },
+   {
+    "nominal_budget": 0.86,
+    "reviewed": 1250,
+    "expected_found": 45.0,
+    "actual_budget": 0.8620689655172413,
+    "capture": 0.8823529411764706,
+    "precision": 0.036,
+    "random_capture": 0.8620689655172412
+   },
+   {
+    "nominal_budget": 0.87,
+    "reviewed": 1265,
+    "expected_found": 46.0,
+    "actual_budget": 0.8724137931034482,
+    "capture": 0.9019607843137255,
+    "precision": 0.03636363636363636,
+    "random_capture": 0.8724137931034482
+   },
+   {
+    "nominal_budget": 0.88,
+    "reviewed": 1280,
+    "expected_found": 47.0,
+    "actual_budget": 0.8827586206896552,
+    "capture": 0.9215686274509803,
+    "precision": 0.03671875,
+    "random_capture": 0.8827586206896552
+   },
+   {
+    "nominal_budget": 0.89,
+    "reviewed": 1295,
+    "expected_found": 47.0,
+    "actual_budget": 0.8931034482758621,
+    "capture": 0.9215686274509803,
+    "precision": 0.036293436293436294,
+    "random_capture": 0.893103448275862
+   },
+   {
+    "nominal_budget": 0.9,
+    "reviewed": 1305,
+    "expected_found": 48.0,
+    "actual_budget": 0.9,
+    "capture": 0.9411764705882353,
+    "precision": 0.0367816091954023,
+    "random_capture": 0.9
+   },
+   {
+    "nominal_budget": 0.91,
+    "reviewed": 1320,
+    "expected_found": 49.0,
+    "actual_budget": 0.9103448275862069,
+    "capture": 0.9607843137254902,
+    "precision": 0.037121212121212124,
+    "random_capture": 0.9103448275862069
+   },
+   {
+    "nominal_budget": 0.92,
+    "reviewed": 1335,
+    "expected_found": 49.0,
+    "actual_budget": 0.9206896551724137,
+    "capture": 0.9607843137254902,
+    "precision": 0.03670411985018727,
+    "random_capture": 0.9206896551724139
+   },
+   {
+    "nominal_budget": 0.93,
+    "reviewed": 1350,
+    "expected_found": 50.0,
+    "actual_budget": 0.9310344827586207,
+    "capture": 0.9803921568627451,
+    "precision": 0.037037037037037035,
+    "random_capture": 0.9310344827586207
+   },
+   {
+    "nominal_budget": 0.94,
+    "reviewed": 1365,
+    "expected_found": 50.0,
+    "actual_budget": 0.9413793103448276,
+    "capture": 0.9803921568627451,
+    "precision": 0.03663003663003663,
+    "random_capture": 0.9413793103448276
+   },
+   {
+    "nominal_budget": 0.95,
+    "reviewed": 1380,
+    "expected_found": 51.0,
+    "actual_budget": 0.9517241379310345,
+    "capture": 1.0,
+    "precision": 0.03695652173913044,
+    "random_capture": 0.9517241379310346
+   },
+   {
+    "nominal_budget": 0.96,
+    "reviewed": 1395,
+    "expected_found": 51.0,
+    "actual_budget": 0.9620689655172414,
+    "capture": 1.0,
+    "precision": 0.03655913978494624,
+    "random_capture": 0.9620689655172415
+   },
+   {
+    "nominal_budget": 0.97,
+    "reviewed": 1410,
+    "expected_found": 51.0,
+    "actual_budget": 0.9724137931034482,
+    "capture": 1.0,
+    "precision": 0.036170212765957444,
+    "random_capture": 0.9724137931034482
+   },
+   {
+    "nominal_budget": 0.98,
+    "reviewed": 1425,
+    "expected_found": 51.0,
+    "actual_budget": 0.9827586206896551,
+    "capture": 1.0,
+    "precision": 0.035789473684210524,
+    "random_capture": 0.9827586206896552
+   },
+   {
+    "nominal_budget": 0.99,
+    "reviewed": 1440,
+    "expected_found": 51.0,
+    "actual_budget": 0.993103448275862,
+    "capture": 1.0,
+    "precision": 0.035416666666666666,
+    "random_capture": 0.993103448275862
+   },
+   {
+    "nominal_budget": 1.0,
+    "reviewed": 1450,
+    "expected_found": 51.0,
+    "actual_budget": 1.0,
+    "capture": 1.0,
+    "precision": 0.03517241379310345,
+    "random_capture": 1.0
+   }
+  ]
+ },
+ "confusion": {
+  "counts": [
+   [
+    1094,
+    18,
+    5
+   ],
+   [
+    190,
+    55,
+    0
+   ],
+   [
+    36,
+    1,
+    0
+   ]
+  ],
+  "row_percent": [
+   [
+    97.94091316025067,
+    1.611459265890779,
+    0.4476275738585497
+   ],
+   [
+    77.55102040816327,
+    22.448979591836736,
+    0.0
+   ],
+   [
+    97.2972972972973,
+    2.7027027027027026,
+    0.0
+   ]
+  ],
+  "labels": [
+   "Pass",
+   "Fail",
+   "Unverifiable"
+  ]
+ },
+ "variance": [
+  0.09088166805621552,
+  0.05912019688372039
+ ],
+ "stable_groups": [
+  2,
+  3,
+  4
+ ]
+}
